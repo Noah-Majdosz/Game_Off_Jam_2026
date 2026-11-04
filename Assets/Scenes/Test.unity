@@ -504,6 +504,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 166788597}
     - target: {fileID: 5073188864426726437, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
+      propertyPath: setShiftTime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073188864426726437, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
       propertyPath: screenTransition
       value: 
       objectReference: {fileID: 94887159}
