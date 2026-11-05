@@ -9,7 +9,7 @@ public class CameraShift : MonoBehaviour
 {
     public Transform angelChar;
     public Transform demonChar;
-    public Transform screenTransition;
+    public GameObject screenTransition;
     public GameObject camera;
     public KeyCode shiftKey;
     private bool onAngel;
