@@ -9,7 +9,16 @@ public class Heaven_Character_Jump : MonoBehaviour
     public float timePassed;
     public float jumpForce;
     public bool canJump;
-    
+    public bool grounded;
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        grounded = true;
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        grounded = false;
+    }
 
     void Update()
     {
@@ -20,6 +29,10 @@ public class Heaven_Character_Jump : MonoBehaviour
             {
                 my_rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
                 counter += 1;
+            }
+            if (Keyboard.current.spaceKey.wasPressedThisFrame && grounded == false)
+            {
+                my_rb.AddForce(Vector2.right * 2000 * Time.deltaTime, ForceMode2D.Impulse);
             }
         }
         if (counter >= 3)
