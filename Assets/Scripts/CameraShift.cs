@@ -7,8 +7,12 @@ using TMPro;
 
 public class CameraShift : MonoBehaviour
 {
+    public AudioSource heavenToHellSFX;
+    public AudioSource hellToHeavenSFX;
     public Transform angelChar;
     public Transform demonChar;
+    public Rigidbody2D demonRB;
+    public Rigidbody2D angelRB;
     public Animator screenTransition;
     private string currentTransition = "";
     public GameObject camera;
@@ -42,7 +46,7 @@ public class CameraShift : MonoBehaviour
          {
             fadeInTimer -= Time.deltaTime;
          }
-         if (currentlyFadingIn && fadeInTimer <= 0)
+         if (currentlyFadingIn == true && fadeInTimer <= 0)
          {
             currentlyFadingIn = false;
             fadeInTimer = 1f;
@@ -74,6 +78,7 @@ public class CameraShift : MonoBehaviour
     {
         screenTransition.SetBool("isFadingIn", true);
         currentlyFadingIn = true;
+        heavenToHellSFX.Play();
     }
 
     void FadeOut()
@@ -81,6 +86,10 @@ public class CameraShift : MonoBehaviour
         currentlyFadingOut = true;
         if (onAngel == true)
         {
+            angelRB.constraints = RigidbodyConstraints2D.FreezePosition;
+            demonRB.constraints = RigidbodyConstraints2D.None;
+            demonRB.gravityScale = 2;
+            angelRB.gravityScale = 0;
             camera.transform.SetParent(demonChar);
             camera.transform.position = new Vector3(demonChar.position.x, demonChar.position.y, -99);
             Debug.Log("On Demon.");
@@ -89,6 +98,10 @@ public class CameraShift : MonoBehaviour
         }
         else if (onDevil == true)
         {
+            demonRB.constraints = RigidbodyConstraints2D.FreezePosition;
+            angelRB.constraints = RigidbodyConstraints2D.None;
+            angelRB.gravityScale = 2;
+            demonRB.gravityScale = 0;
             camera.transform.SetParent(angelChar);
             camera.transform.position = new Vector3(angelChar.position.x, angelChar.position.y, -99);
             Debug.Log("On Angel.");

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class PlayerAttack : MonoBehaviour
 {
+    public AudioSource swingSFX;
     private GameObject attackArea = default;
 
     private bool attacking = false;
@@ -39,5 +40,6 @@ public class PlayerAttack : MonoBehaviour
     {
         attacking = true;
         attackArea.SetActive(attacking);
+        swingSFX.Play();
     }
 }
