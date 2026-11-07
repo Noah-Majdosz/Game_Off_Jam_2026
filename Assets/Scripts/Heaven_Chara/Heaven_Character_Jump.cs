@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
 using static UnityEditor.Experimental.AssetDatabaseExperimental.AssetDatabaseCounters;
 
 public class Heaven_Character_Jump : MonoBehaviour
@@ -10,38 +11,70 @@ public class Heaven_Character_Jump : MonoBehaviour
     public float timePassed;
     public float timeThreshold;
     public float jumpForce;
+    public float airDashForce;
     public bool canJump;
     public bool grounded;
+    public bool onCloud;
+
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        grounded = true;
-        print("grounded");
+        if (collision.gameObject.tag == ("Ground"))
+		{
+		    grounded = true;
+            print("grounded");
+        }
     }
     private void OnCollisionExit2D(Collision2D collision)
     {
-        grounded = false;
+        if (collision.gameObject.tag == ("Ground"))
+		{
+		    grounded = false;
+            print("left the ground");
+		}   
+        if (collision.gameObject.tag == ("Cloud"))
+		{
+		    onCloud = false;
+            print("left a cloud");
+		}
     }
-
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == ("Cloud"))
+		{
+		    onCloud = true;
+            print("on a cloud");
+		}
+    }
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == ("Cloud"))
+		{
+		    onCloud = false;
+            print("off a cloud");
+		}
+    }
     void Update()
     {
-
         if (canJump == true)
         {
             if (Keyboard.current.upArrowKey.wasPressedThisFrame)
             {
-                my_rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+                my_rb.linearVelocity = new Vector3(0, jumpForce, 0);
+                // my_rb.AddForce(Vector2.up * jumpForce * Time.deltaTime, ForceMode2D.Impulse);
                 counter += 1;
                 airDashSFX.Play();
             }
+            
             if (Keyboard.current.spaceKey.wasPressedThisFrame && grounded == false)
             {
-                my_rb.AddForce(Vector2.right * 2000 * Time.deltaTime, ForceMode2D.Impulse);
+                my_rb.linearVelocity = new Vector3(airDashForce, 0, 0);
                 airDashSFX.Play();
             }
         }
         if (counter >= 3)
         {
+            counter = 3;
             canJump = false;
             timePassed += Time.deltaTime;
             if (timePassed >= timeThreshold)
