@@ -672,13 +672,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven_Character
       objectReference: {fileID: 0}
+    - target: {fileID: 1564400158963822852, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: moveSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1564400158963822852, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: maxMoveSpeed
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 1564400158963822852, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: setAirDashTime
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 2157344814731287799, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: jumpForce
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 2157344814731287799, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: airDashForce
-      value: 20
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 2157344814731287799, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: timeThreshold

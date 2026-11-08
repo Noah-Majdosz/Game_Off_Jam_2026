@@ -22,6 +22,8 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("Ground"))
         {
+            counter = 0;
+            canJump = true;
             grounded = true;
             print("grounded");
         }
@@ -70,7 +72,7 @@ public class Heaven_Character_Jump : MonoBehaviour
         {
             if (Keyboard.current.upArrowKey.wasPressedThisFrame)
             {
-                my_rb.linearVelocity = new Vector3(0, jumpForce, 0);
+                my_rb.linearVelocityY = jumpForce;
                 // my_rb.AddForce(Vector2.up * jumpForce * Time.deltaTime, ForceMode2D.Impulse);
                 counter += 1;
                 airDashSFX.Play();
@@ -80,13 +82,15 @@ public class Heaven_Character_Jump : MonoBehaviour
             {
                 if (isRight == true)
                 {
-                    my_rb.linearVelocity = new Vector3(airDashForce, 0, 0);
+                    my_rb.linearVelocityX = my_rb.linearVelocityX + airDashForce;
                     airDashSFX.Play();
+                    counter += 1;
                 }
                 if (isRight == false)
                 {
-                    my_rb.linearVelocity = new Vector3(-airDashForce, 0, 0);
+                    my_rb.linearVelocityX = my_rb.linearVelocityX - airDashForce;
                     airDashSFX.Play();
+                    counter += 1;
                 }
             }
 
@@ -96,13 +100,13 @@ public class Heaven_Character_Jump : MonoBehaviour
         {
             counter = 3;
             canJump = false;
-            timePassed += Time.deltaTime;
-            if (timePassed >= timeThreshold)
-            {
-                canJump = true;
-                timePassed = 0f;
-                counter = 0;
-            }
+            // timePassed += Time.deltaTime;
+            // if (timePassed >= timeThreshold)
+            // {
+            //     canJump = true;
+            //     timePassed = 0f;
+            //     counter = 0;
+            // }
         }
     }
 }

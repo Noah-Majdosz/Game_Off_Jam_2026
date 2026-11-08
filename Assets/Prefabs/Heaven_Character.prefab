@@ -181,7 +181,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e9c6d029e67a51419952e872cb3e6c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Heaven_Character
-  moveSpeed: 30
+  jumpCount: {fileID: 2157344814731287799}
+  moveSpeed: 5
+  maxMoveSpeed: 15
+  setAirDashTime: 0.3
   my_rb: {fileID: 4438208656938694112}
 --- !u!114 &2157344814731287799
 MonoBehaviour:
@@ -199,10 +202,13 @@ MonoBehaviour:
   airDashSFX: {fileID: 8342427292863054449}
   counter: 0
   timePassed: 0
-  timeThreshold: 0
+  timeThreshold: 1.5
   jumpForce: 10
+  airDashForce: 15
   canJump: 1
   grounded: 0
+  onCloud: 0
+  isRight: 0
 --- !u!1 &7416486263084024790
 GameObject:
   m_ObjectHideFlags: 0
