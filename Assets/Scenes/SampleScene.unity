@@ -399,7 +399,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 9
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1077,6 +1077,18 @@ PrefabInstance:
     - target: {fileID: 1424315076124746920, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_Name
       value: Heaven_Character
+      objectReference: {fileID: 0}
+    - target: {fileID: 1564400158963822852, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: maxMoveSpeed
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 2157344814731287799, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: airDashForce
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2157344814731287799, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: timeThreshold
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.x

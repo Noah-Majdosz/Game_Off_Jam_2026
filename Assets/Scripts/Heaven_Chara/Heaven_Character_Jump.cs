@@ -15,47 +15,57 @@ public class Heaven_Character_Jump : MonoBehaviour
     public bool canJump;
     public bool grounded;
     public bool onCloud;
+    public bool isRight;
 
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.tag == ("Ground"))
-		{
-		    grounded = true;
+        {
+            grounded = true;
             print("grounded");
         }
     }
     private void OnCollisionExit2D(Collision2D collision)
     {
         if (collision.gameObject.tag == ("Ground"))
-		{
-		    grounded = false;
+        {
+            grounded = false;
             print("left the ground");
-		}   
+        }
         if (collision.gameObject.tag == ("Cloud"))
-		{
-		    onCloud = false;
+        {
+            onCloud = false;
             print("left a cloud");
-		}
+        }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.tag == ("Cloud"))
-		{
-		    onCloud = true;
+        {
+            onCloud = true;
             print("on a cloud");
-		}
+        }
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.gameObject.tag == ("Cloud"))
-		{
-		    onCloud = false;
+        {
+            onCloud = false;
             print("off a cloud");
-		}
+        }
     }
     void Update()
     {
+        if (Input.GetKey(KeyCode.RightArrow))
+        {
+            isRight = true;
+        }
+        if (Input.GetKey(KeyCode.LeftArrow))
+        {
+            isRight = false;
+        }
+
         if (canJump == true)
         {
             if (Keyboard.current.upArrowKey.wasPressedThisFrame)
@@ -65,20 +75,30 @@ public class Heaven_Character_Jump : MonoBehaviour
                 counter += 1;
                 airDashSFX.Play();
             }
-            
+
             if (Keyboard.current.spaceKey.wasPressedThisFrame && grounded == false)
             {
-                my_rb.linearVelocity = new Vector3(airDashForce, 0, 0);
-                airDashSFX.Play();
+                if (isRight == true)
+                {
+                    my_rb.linearVelocity = new Vector3(airDashForce, 0, 0);
+                    airDashSFX.Play();
+                }
+                if (isRight == false)
+                {
+                    my_rb.linearVelocity = new Vector3(-airDashForce, 0, 0);
+                    airDashSFX.Play();
+                }
             }
+
         }
+        
         if (counter >= 3)
         {
             counter = 3;
             canJump = false;
             timePassed += Time.deltaTime;
             if (timePassed >= timeThreshold)
-           {
+            {
                 canJump = true;
                 timePassed = 0f;
                 counter = 0;
@@ -86,3 +106,4 @@ public class Heaven_Character_Jump : MonoBehaviour
         }
     }
 }
+

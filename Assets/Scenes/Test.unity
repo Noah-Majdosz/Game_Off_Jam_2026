@@ -684,6 +684,10 @@ PrefabInstance:
       propertyPath: timeThreshold
       value: 1.5
       objectReference: {fileID: 0}
+    - target: {fileID: 4438208656938694112, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: m_Constraints
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.034135

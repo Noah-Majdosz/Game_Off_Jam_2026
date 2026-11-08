@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class Heaven_Character_Movement : MonoBehaviour
 {
     public float moveSpeed;
+    public float maxMoveSpeed;
     
     public Rigidbody2D my_rb;
 
@@ -20,6 +21,14 @@ public class Heaven_Character_Movement : MonoBehaviour
         {
             // Debug.Log("Left Arrow Pressed!");
             my_rb.AddForce(Vector2.left * moveSpeed * Time.deltaTime, ForceMode2D.Impulse);
+        }
+    }
+
+    void FixedUpdate()
+    {
+        if(my_rb.linearVelocity.magnitude > maxMoveSpeed)
+        {
+            my_rb.linearVelocity = my_rb.linearVelocity.normalized * maxMoveSpeed;
         }
     }
 }
