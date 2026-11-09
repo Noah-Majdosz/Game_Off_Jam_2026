@@ -16,6 +16,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     public bool grounded;
     public bool onCloud;
     public bool isRight;
+    private bool justLeft = false;
 
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -33,18 +34,15 @@ public class Heaven_Character_Jump : MonoBehaviour
         if (collision.gameObject.tag == ("Ground"))
         {
             grounded = false;
+            justLeft = true;
             print("left the ground");
-        }
-        if (collision.gameObject.tag == ("Cloud"))
-        {
-            onCloud = false;
-            print("left a cloud");
         }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.tag == ("Cloud"))
         {
+            counter = 0;
             onCloud = true;
             print("on a cloud");
         }
@@ -54,11 +52,17 @@ public class Heaven_Character_Jump : MonoBehaviour
         if (collision.gameObject.tag == ("Cloud"))
         {
             onCloud = false;
+            justLeft = true;
             print("off a cloud");
         }
     }
     void Update()
     {
+        // if (justLeft == true)
+        // {
+        //     my_rb.AddForce(Vector2.down * Time.deltaTime, ForceMode2D.Impulse);
+        //     justLeft = false;
+        // }
         if (Input.GetKey(KeyCode.RightArrow))
         {
             isRight = true;

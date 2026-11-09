@@ -9,104 +9,106 @@ public class CameraShift : MonoBehaviour
 {
     public AudioSource heavenToHellSFX;
     public AudioSource hellToHeavenSFX;
-    public Transform angelChar;
-    public Transform demonChar;
-    public Rigidbody2D demonRB;
-    public Rigidbody2D angelRB;
-    public Animator screenTransition;
-    private string currentTransition = "";
-    public GameObject camera;
+    public GameObject heavenArea;
+    public GameObject hellArea;
     public KeyCode shiftKey;
-    private bool onAngel;
-    private bool onDevil;
+    public static bool inHeaven = true;
+    public static bool inHell = false;
     private bool currentlyShifting;
-    private bool currentlyFadingIn;
-    private bool currentlyFadingOut;
-    private float fadeInTimer = 1f;
-    private float fadeOutTimer = 1f;
-    private float timeUntilNextShift = 1.5f;
+    private float timeUntilNextShift;
     public float setShiftTime = 1f;
-    private float nextShiftTime;
 
     void Start()
     {
-        nextShiftTime = setShiftTime;
-        camera.transform.SetParent(angelChar);
-        onAngel = true;
+        timeUntilNextShift = setShiftTime;
     }
 
     void Update()
     {
-         if (Input.GetKeyDown(shiftKey) && currentlyFadingIn == false && currentlyShifting == false)
-         {
-            currentlyShifting = true;
-            FadeIn();
-         }
-         if (currentlyFadingIn == true)
-         {
-            fadeInTimer -= Time.deltaTime;
-         }
-         if (currentlyFadingIn == true && fadeInTimer <= 0)
-         {
-            currentlyFadingIn = false;
-            fadeInTimer = 1f;
-            screenTransition.SetBool("isFadingIn", false);
-            FadeOut();
-         }
-         if (currentlyFadingOut == true)
-         {
-            fadeOutTimer -= Time.deltaTime;
-         }
-         if (currentlyFadingOut == true && fadeOutTimer <= 0)
-         {
-            currentlyFadingOut = false;
-            fadeOutTimer = 1f;
-         }
-         if (currentlyShifting == true)
-         {
+        if (Input.GetKeyDown(shiftKey))
+        {
+            if (inHeaven == true && currentlyShifting == false)
+            {
+                hellArea.SetActive(true);
+                heavenArea.SetActive(false);
+                inHell = true;
+                inHeaven = false;
+                currentlyShifting = true;
+            }
+
+            if (inHell == true && currentlyShifting == false)
+            {
+                heavenArea.SetActive(true);
+                hellArea.SetActive(false);
+                inHeaven = true;
+                inHell = false;
+                currentlyShifting = true;
+            }
+        }
+
+        if (currentlyShifting == true)
+        {
             timeUntilNextShift -= Time.deltaTime;
             if (timeUntilNextShift <= 0)
             {
                 currentlyShifting = false;
-                timeUntilNextShift = 1.5f;
+                timeUntilNextShift = setShiftTime;
             }
-         }
-
-    }
-
-    void FadeIn()
-    {
-        screenTransition.SetBool("isFadingIn", true);
-        currentlyFadingIn = true;
-        heavenToHellSFX.Play();
-    }
-
-    void FadeOut()
-    {
-        currentlyFadingOut = true;
-        if (onAngel == true)
-        {
-            angelRB.constraints = RigidbodyConstraints2D.FreezePosition;
-            demonRB.constraints = RigidbodyConstraints2D.None;
-            demonRB.gravityScale = 2;
-            angelRB.gravityScale = 0;
-            camera.transform.SetParent(demonChar);
-            camera.transform.position = new Vector3(demonChar.position.x, demonChar.position.y, -99);
-            Debug.Log("On Demon.");
-            onAngel = false;
-            onDevil = true; 
         }
-        else if (onDevil == true)
-        {
-            demonRB.constraints = RigidbodyConstraints2D.FreezePosition;
-            angelRB.constraints = RigidbodyConstraints2D.None;
-            angelRB.gravityScale = 2;
-            demonRB.gravityScale = 0;
-            camera.transform.SetParent(angelChar);
-            camera.transform.position = new Vector3(angelChar.position.x, angelChar.position.y, -99);
-            Debug.Log("On Angel.");
-            onAngel = true;
-            onDevil = false;
-        }
+        //  if (Input.GetKeyDown(shiftKey) && currentlyFadingIn == false && currentlyShifting == false)
+        //  {
+        //     currentlyShifting = true;
+        //     FadeIn();
+        //  }
+        //  if (currentlyFadingIn == true)
+        //  {
+        //     fadeInTimer -= Time.deltaTime;
+        //  }
+        //  if (currentlyFadingIn == true && fadeInTimer <= 0)
+        //  {
+        //     currentlyFadingIn = false;
+        //     fadeInTimer = 1f;
+        //     screenTransition.SetBool("isFadingIn", false);
+        //     FadeOut();
+        //  }
+        //  if (currentlyFadingOut == true)
+        //  {
+        //     fadeOutTimer -= Time.deltaTime;
+        //  }
+        //  if (currentlyFadingOut == true && fadeOutTimer <= 0)
+        //  {
+        //     currentlyFadingOut = false;
+        //     fadeOutTimer = 1f;
+        //  }
+        //  if (currentlyShifting == true)
+        //  {
+        //     timeUntilNextShift -= Time.deltaTime;
+        //     if (timeUntilNextShift <= 0)
+        //     {
+        //         currentlyShifting = false;
+        //         timeUntilNextShift = 1.5f;
+        //     }
+        //  }
+
     }
+    // void FadeOut()
+    // {
+    //     currentlyFadingOut = true;
+    //     if (onAngel == true)
+    //     {
+
+    //         Debug.Log("On Demon.");
+    //         onDemon = true;
+    //         onAngel = false;
+
+    //     }
+    //     else if (onDemon == true)
+    //     {
+
+    //         Debug.Log("On Angel.");
+    //         onDemon = false;
+    //         onAngel = true;            
+
+    //     }
+    // }
 }

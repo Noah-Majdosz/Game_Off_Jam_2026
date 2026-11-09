@@ -3,7 +3,8 @@ using UnityEngine;
 public class PlayerAttack : MonoBehaviour
 {
     public AudioSource swingSFX;
-    private GameObject attackArea = default;
+    public GameObject attackArea;
+    
 
     private bool attacking = false;
 
@@ -12,11 +13,12 @@ public class PlayerAttack : MonoBehaviour
 
     void Start()
     {
-        attackArea = transform.GetChild(0).gameObject;
+        // attackArea = transform.GetChild(0).gameObject;
     }
 
     void Update()
     {
+        
         if (Input.GetKeyDown(KeyCode.Z))
         {
             Attack();
