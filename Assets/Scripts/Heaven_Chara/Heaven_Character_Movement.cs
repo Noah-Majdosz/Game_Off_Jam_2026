@@ -29,7 +29,7 @@ public class Heaven_Character_Movement : MonoBehaviour
                 my_rb.gravityScale = 2;
             }
         }
-        if (Input.GetKeyDown(KeyCode.Space) && airDashing == false && jumpCount.counter < 3)
+        if (Input.GetKeyDown(KeyCode.X) && airDashing == false && jumpCount.counter < 3)
         {  
             airDashing = true;
             my_rb.gravityScale = 0;

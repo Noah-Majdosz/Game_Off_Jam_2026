@@ -12,8 +12,8 @@ public class CameraShift : MonoBehaviour
     public GameObject heavenArea;
     public GameObject hellArea;
     public KeyCode shiftKey;
-    public static bool inHeaven = true;
-    public static bool inHell = false;
+    public  bool inHeaven = true;
+    public  bool inHell = false;
     private bool currentlyShifting;
     private float timeUntilNextShift;
     public float setShiftTime = 1f;

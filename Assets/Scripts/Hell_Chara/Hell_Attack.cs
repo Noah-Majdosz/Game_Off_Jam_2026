@@ -3,7 +3,9 @@ using UnityEngine;
 public class PlayerAttack : MonoBehaviour
 {
     public AudioSource swingSFX;
-    public GameObject attackArea;
+    public GameObject attackAreaR;
+    public GameObject attackAreaL;
+    public Heaven_Character_Jump rightCheck;
     
 
     private bool attacking = false;
@@ -11,15 +13,12 @@ public class PlayerAttack : MonoBehaviour
     private float timeToAttack = 0.25f;
     private float timer = 0f;
 
-    void Start()
-    {
-        // attackArea = transform.GetChild(0).gameObject;
-    }
+
 
     void Update()
     {
         
-        if (Input.GetKeyDown(KeyCode.Z))
+        if (Input.GetKeyDown(KeyCode.Z) && attacking == false)
         {
             Attack();
         }
@@ -32,7 +31,8 @@ public class PlayerAttack : MonoBehaviour
             {
                 timer = 0;
                 attacking = false;
-                attackArea.SetActive(attacking);
+                attackAreaR.SetActive(attacking);
+                attackAreaL.SetActive(attacking);
             }
 
         }
@@ -40,8 +40,17 @@ public class PlayerAttack : MonoBehaviour
 
     private void Attack()
     {
-        attacking = true;
-        attackArea.SetActive(attacking);
-        swingSFX.Play();
+        if (rightCheck.isRight == true)
+        {
+            attacking = true;
+            attackAreaR.SetActive(attacking);
+            swingSFX.Play(); 
+        }
+        else
+        {
+            attacking = true;
+            attackAreaL.SetActive(attacking);
+            swingSFX.Play();
+        }
     }
 }

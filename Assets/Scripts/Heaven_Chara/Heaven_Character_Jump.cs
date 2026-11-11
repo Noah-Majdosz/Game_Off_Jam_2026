@@ -23,10 +23,25 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("Ground"))
         {
-            counter = 0;
-            canJump = true;
-            grounded = true;
-            print("grounded");
+            Vector3 normal = collision.GetContact(0).normal;
+            if (normal == Vector3.up)
+            {
+                counter = 0;
+                canJump = true;
+                grounded = true;
+                print("grounded");
+            }
+        }
+    
+        if (collision.gameObject.tag == ("Cloud"))
+        {
+            Vector3 normal = collision.GetContact(0).normal;
+            if (normal == Vector3.up)
+            {
+                counter = 0;
+                onCloud = true;
+                print("on a cloud");
+            }
         }
     }
     private void OnCollisionExit2D(Collision2D collision)
@@ -37,18 +52,7 @@ public class Heaven_Character_Jump : MonoBehaviour
             justLeft = true;
             print("left the ground");
         }
-    }
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.tag == ("Cloud"))
-        {
-            counter = 0;
-            onCloud = true;
-            print("on a cloud");
-        }
-    }
-    private void OnTriggerExit2D(Collider2D collision)
-    {
+
         if (collision.gameObject.tag == ("Cloud"))
         {
             onCloud = false;
@@ -82,7 +86,7 @@ public class Heaven_Character_Jump : MonoBehaviour
                 airDashSFX.Play();
             }
 
-            if (Keyboard.current.spaceKey.wasPressedThisFrame && grounded == false)
+            if (Keyboard.current.xKey.wasPressedThisFrame && grounded == false)
             {
                 if (isRight == true)
                 {
