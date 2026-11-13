@@ -66,6 +66,13 @@ public class Heaven_Character_Jump : MonoBehaviour
             print("off a cloud");
         }
     }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == ("DeathZone"))
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+        }
+    }
     void Update()
     {
         // if (justLeft == true)

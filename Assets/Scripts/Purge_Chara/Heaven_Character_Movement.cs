@@ -33,6 +33,7 @@ public class Heaven_Character_Movement : MonoBehaviour
         {  
             airDashing = true;
             my_rb.gravityScale = 0;
+
         }
         if (Input.GetKey(KeyCode.RightArrow) && airDashing == false)
         {
@@ -45,6 +46,17 @@ public class Heaven_Character_Movement : MonoBehaviour
             // Debug.Log("Left Arrow Pressed!");
             my_rb.linearVelocityX = -moveSpeed;
         }
+
+        if (Input.GetKeyUp(KeyCode.LeftArrow))
+        {
+            my_rb.linearVelocityX = 0f;
+        }
+
+        if (Input.GetKeyUp(KeyCode.RightArrow))
+        {
+            my_rb.linearVelocityX = 0f;
+        }
+
     }
 
     void FixedUpdate()

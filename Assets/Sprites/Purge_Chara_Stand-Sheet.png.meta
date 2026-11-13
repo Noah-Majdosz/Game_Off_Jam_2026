@@ -1,0 +1,516 @@
+fileFormatVersion: 2
+guid: f7836f64b9148c34e9db1b28154ddc9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3859290419848146006
+    second: Purge_Chara_Stand-Sheet_0
+  - first:
+      213: 9133908047155836604
+    second: Purge_Chara_Stand-Sheet_1
+  - first:
+      213: 8026134955336967821
+    second: Purge_Chara_Stand-Sheet_2
+  - first:
+      213: 7635683192809022181
+    second: Purge_Chara_Stand-Sheet_3
+  - first:
+      213: 6975246528759598758
+    second: Purge_Chara_Stand-Sheet_4
+  - first:
+      213: -6571889591108508589
+    second: Purge_Chara_Stand-Sheet_5
+  - first:
+      213: 1348571825532747057
+    second: Purge_Chara_Stand-Sheet_6
+  - first:
+      213: 6079780508085867881
+    second: Purge_Chara_Stand-Sheet_7
+  - first:
+      213: 4715883706784473350
+    second: Purge_Chara_Stand-Sheet_8
+  - first:
+      213: 5341401775279394340
+    second: Purge_Chara_Stand-Sheet_9
+  - first:
+      213: -114224236422946763
+    second: Purge_Chara_Stand-Sheet_10
+  - first:
+      213: 4039376162302983642
+    second: Purge_Chara_Stand-Sheet_11
+  - first:
+      213: -6785729331963791629
+    second: Purge_Chara_Stand-Sheet_12
+  - first:
+      213: 6537342513281807034
+    second: Purge_Chara_Stand-Sheet_13
+  - first:
+      213: -9187656557793551801
+    second: Purge_Chara_Stand-Sheet_14
+  - first:
+      213: 3962187886092130333
+    second: Purge_Chara_Stand-Sheet_15
+  - first:
+      213: 1365951220754791092
+    second: Purge_Chara_Stand-Sheet_16
+  - first:
+      213: 5021034356404354080
+    second: Purge_Chara_Stand-Sheet_17
+  - first:
+      213: 7979090974479544528
+    second: Purge_Chara_Stand-Sheet_18
+  - first:
+      213: 784007404887135956
+    second: Purge_Chara_Stand-Sheet_19
+  - first:
+      213: -6481269722224055832
+    second: Purge_Chara_Stand-Sheet_20
+  - first:
+      213: -527276763044973838
+    second: Purge_Chara_Stand-Sheet_21
+  - first:
+      213: -7964964130571898908
+    second: Purge_Chara_Stand-Sheet_22
+  - first:
+      213: 5274353632287588039
+    second: Purge_Chara_Stand-Sheet_23
+  - first:
+      213: 1510322541669087942
+    second: Purge_Chara_Stand-Sheet_24
+  - first:
+      213: -6106151078396613246
+    second: Purge_Chara_Stand-Sheet_25
+  - first:
+      213: 4718299272283214661
+    second: Purge_Chara_Stand-Sheet_26
+  - first:
+      213: 7500407348259974278
+    second: Purge_Chara_Stand-Sheet_27
+  - first:
+      213: -1145783810971981353
+    second: Purge_Chara_Stand-Sheet_28
+  - first:
+      213: -6790454507237148687
+    second: Purge_Chara_Stand-Sheet_29
+  - first:
+      213: 2427908828025897439
+    second: Purge_Chara_Stand-Sheet_30
+  - first:
+      213: 7281931815417359642
+    second: Purge_Chara_Stand-Sheet_31
+  - first:
+      213: 4624693266709039571
+    second: Purge_Chara_Stand-Sheet_32
+  - first:
+      213: 9049873473041274375
+    second: Purge_Chara_Stand-Sheet_33
+  - first:
+      213: -2205596180893585642
+    second: Purge_Chara_Stand-Sheet_34
+  - first:
+      213: 728080265899153884
+    second: Purge_Chara_Stand-Sheet_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa312ef7fcb017ac0800000000000000
+      internalID: -3859290419848146006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb63ec1b9f822ce70800000000000000
+      internalID: 9133908047155836604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86a434b73f826f60800000000000000
+      internalID: 8026134955336967821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26dc4886567f960800000000000000
+      internalID: 7635683192809022181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae0e7fe2cd0dc060800000000000000
+      internalID: 6975246528759598758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354e3ea7c35fbc4a0800000000000000
+      internalID: -6571889591108508589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dbaf62ee617b210800000000000000
+      internalID: 1348571825532747057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9655dc8f828bf5450800000000000000
+      internalID: 6079780508085867881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601e0f8de3f227140800000000000000
+      internalID: 4715883706784473350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e4b2a5d98702a40800000000000000
+      internalID: 5341401775279394340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530254389a13a6ef0800000000000000
+      internalID: -114224236422946763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purge_Chara_Stand-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addff34d73fbe0830800000000000000
+      internalID: 4039376162302983642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d89afafd55c55924b8ff6321a5601ce0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Purge_Chara_Stand-Sheet_0: -3859290419848146006
+      Purge_Chara_Stand-Sheet_1: 9133908047155836604
+      Purge_Chara_Stand-Sheet_10: -114224236422946763
+      Purge_Chara_Stand-Sheet_11: 4039376162302983642
+      Purge_Chara_Stand-Sheet_2: 8026134955336967821
+      Purge_Chara_Stand-Sheet_3: 7635683192809022181
+      Purge_Chara_Stand-Sheet_4: 6975246528759598758
+      Purge_Chara_Stand-Sheet_5: -6571889591108508589
+      Purge_Chara_Stand-Sheet_6: 1348571825532747057
+      Purge_Chara_Stand-Sheet_7: 6079780508085867881
+      Purge_Chara_Stand-Sheet_8: 4715883706784473350
+      Purge_Chara_Stand-Sheet_9: 5341401775279394340
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
