@@ -144,7 +144,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Heaven_Character
   jumpCount: {fileID: 2157344814731287799}
-  moveSpeed: 5
+  moveSpeed: 10
   maxMoveSpeed: 15
   setAirDashTime: 0.3
   my_rb: {fileID: 4438208656938694112}
