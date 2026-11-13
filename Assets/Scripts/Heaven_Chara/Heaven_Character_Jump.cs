@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 using static UnityEditor.Experimental.AssetDatabaseExperimental.AssetDatabaseCounters;
 
 public class Heaven_Character_Jump : MonoBehaviour
@@ -42,6 +43,11 @@ public class Heaven_Character_Jump : MonoBehaviour
                 onCloud = true;
                 print("on a cloud");
             }
+        }
+
+        if (collision.gameObject.tag == ("DeathZone"))
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
         }
     }
     private void OnCollisionExit2D(Collision2D collision)

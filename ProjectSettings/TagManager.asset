@@ -8,6 +8,7 @@ TagManager:
   - Cloud
   - Spikes
   - Enemy
+  - DeathZone
   layers:
   - Default
   - TransparentFX
