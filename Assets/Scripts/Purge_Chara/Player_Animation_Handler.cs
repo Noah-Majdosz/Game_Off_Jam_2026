@@ -18,7 +18,7 @@ public class Player_Animation_Handler : MonoBehaviour
     {
         if (attacking == false)
         {
-            if (playerRB.linearVelocityX == 0f && playerRB.linearVelocityY == 0f)
+            if (!Input.GetKey(KeyCode.LeftArrow) && !Input.GetKey(KeyCode.RightArrow) && playerRB.linearVelocityY == 0f)
             {
                 playerAnimations.Play("Purge_Chara_Stand");
             }
