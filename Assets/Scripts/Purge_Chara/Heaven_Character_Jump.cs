@@ -22,7 +22,7 @@ public class Heaven_Character_Jump : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == ("Ground"))
+        if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
         {
             Vector3 normal = collision.GetContact(0).normal;
             if (normal == Vector3.up)
@@ -52,7 +52,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     }
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == ("Ground"))
+        if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
         {
             grounded = false;
             justLeft = true;
