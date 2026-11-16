@@ -144,9 +144,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Heaven_Character
   jumpCount: {fileID: 2157344814731287799}
-  moveSpeed: 10
+  moveSpeed: 7
   maxMoveSpeed: 15
   setAirDashTime: 0.3
+  airDashing: 0
   my_rb: {fileID: 4438208656938694112}
 --- !u!114 &2157344814731287799
 MonoBehaviour:
@@ -163,6 +164,7 @@ MonoBehaviour:
   my_rb: {fileID: 4438208656938694112}
   airDashSFX: {fileID: 8342427292863054449}
   counter: 0
+  canAirDash: 0
   timePassed: 0
   timeThreshold: 1.5
   jumpForce: 10
@@ -958,8 +960,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6732401787586816423, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
+      propertyPath: m_Depth
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6732401787586816423, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
       propertyPath: orthographic size
-      value: 7
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 8444622221169182543, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
       propertyPath: m_IsActive
@@ -975,7 +981,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1913182175636144602, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 983642332319905537}
+      addedObject: {fileID: 8207976291677047024}
   m_SourcePrefab: {fileID: 100100000, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
 --- !u!4 &1837474216673231104 stripped
 Transform:
@@ -992,7 +998,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1913182175636144602, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
   m_PrefabInstance: {fileID: 6129407316376223559}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &983642332319905537
+--- !u!114 &8207976291677047024
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1001,18 +1007,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 5736735417880690333}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
+  m_Script: {fileID: 11500000, guid: 3d70c19f6c984b84eba0c9f836ba123e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
-  m_ComponentVersion: 1
-  m_AssetsPPU: 42
-  m_RefResolutionX: 960
-  m_RefResolutionY: 540
-  m_CropFrame: 0
-  m_GridSnapping: 0
-  m_FilterMode: 0
-  m_UpscaleRT: 0
-  m_PixelSnapping: 0
-  m_CropFrameX: 0
-  m_CropFrameY: 0
-  m_StretchFill: 0
+  m_EditorClassIdentifier: '::'

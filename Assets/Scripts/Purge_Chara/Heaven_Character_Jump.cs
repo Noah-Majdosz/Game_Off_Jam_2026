@@ -9,6 +9,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     public Rigidbody2D my_rb;
     public AudioSource airDashSFX;
     public int counter;
+    public  bool canAirDash;
     public float timePassed;
     public float timeThreshold;
     public float jumpForce;
@@ -16,8 +17,10 @@ public class Heaven_Character_Jump : MonoBehaviour
     public bool canJump;
     public bool grounded;
     public bool onCloud;
-    public bool isRight;
+    public bool isRight = true;
     private bool justLeft = false;
+    private float airDashTime = 0.3f;   
+    public bool airDashing = false;
 
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -29,6 +32,7 @@ public class Heaven_Character_Jump : MonoBehaviour
             {
                 counter = 0;
                 canJump = true;
+                canAirDash = true;
                 grounded = true;
                 print("grounded");
             }
@@ -41,12 +45,16 @@ public class Heaven_Character_Jump : MonoBehaviour
             {
                 counter = 0;
                 onCloud = true;
+                canJump = true;
+                canAirDash = true;
                 print("on a cloud");
             }
         }
 
         if (collision.gameObject.tag == ("DeathZone"))
         {
+            canJump = true;
+            canAirDash = true;
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
         }
     }
@@ -98,28 +106,47 @@ public class Heaven_Character_Jump : MonoBehaviour
                 counter += 1;
                 airDashSFX.Play();
             }
+        }
 
+        if (canAirDash == true)
+        {
             if (Keyboard.current.xKey.wasPressedThisFrame && grounded == false)
             {
+                if (Input.GetKeyDown(KeyCode.X) && airDashing == false && canAirDash == true)
+                {  
+                    airDashing = true;
+                    my_rb.gravityScale = 0;
+                    Debug.Log("EWKDQJKJD#WQ");
+                }
                 if (isRight == true)
                 {
                     my_rb.linearVelocityX = my_rb.linearVelocityX + airDashForce;
                     airDashSFX.Play();
-                    counter += 1;
+                    canAirDash = false;
                 }
                 if (isRight == false)
                 {
                     my_rb.linearVelocityX = my_rb.linearVelocityX - airDashForce;
                     airDashSFX.Play();
-                    counter += 1;
+                    canAirDash = false;
                 }
             }
 
         }
+        if (airDashing == true)
+        {        
+            airDashTime -= Time.deltaTime;
+            if (airDashTime <= 0)
+            {
+                airDashTime = 0.3f;
+                airDashing = false;
+                my_rb.gravityScale = 2;
+            }
+         }
         
-        if (counter >= 3)
+        if (counter >= 2)
         {
-            counter = 3;
+            counter = 2;
             canJump = false;
             // timePassed += Time.deltaTime;
             // if (timePassed >= timeThreshold)

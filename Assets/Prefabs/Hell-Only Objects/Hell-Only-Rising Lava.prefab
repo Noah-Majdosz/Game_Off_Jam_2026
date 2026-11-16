@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2551041270104848703}
   - component: {fileID: 2575675611608151379}
   - component: {fileID: 7278616584065050278}
+  - component: {fileID: 2209457395735445518}
   m_Layer: 0
   m_Name: Hell-Only-Rising Lava
   m_TagString: DeathZone
@@ -183,3 +184,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 5
+--- !u!114 &2209457395735445518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314624976702063349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8026870dc013f72488083737dc3970ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hell_Check
+  hellCheck: {fileID: 0}
