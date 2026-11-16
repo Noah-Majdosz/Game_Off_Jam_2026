@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 86592f656975a51468742bad2d369758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8581460119821818475
+    second: Lava_Geyser-Sheet_0
+  - first:
+      213: 4100771485358814880
+    second: Lava_Geyser-Sheet_1
+  - first:
+      213: -5483426204857476056
+    second: Lava_Geyser-Sheet_2
+  - first:
+      213: -6554168675979834000
+    second: Lava_Geyser-Sheet_3
+  - first:
+      213: 8337594042022224010
+    second: Lava_Geyser-Sheet_4
+  - first:
+      213: -4216925541949567340
+    second: Lava_Geyser-Sheet_5
+  - first:
+      213: -7228440051730669142
+    second: Lava_Geyser-Sheet_6
+  - first:
+      213: -9103385077303732584
+    second: Lava_Geyser-Sheet_7
+  - first:
+      213: 3479374776746545131
+    second: Lava_Geyser-Sheet_8
+  - first:
+      213: -6115107719191226980
+    second: Lava_Geyser-Sheet_9
+  - first:
+      213: 293609007200268483
+    second: Lava_Geyser-Sheet_10
+  - first:
+      213: -5882268390158971378
+    second: Lava_Geyser-Sheet_11
+  - first:
+      213: 6137336327995360631
+    second: Lava_Geyser-Sheet_12
+  - first:
+      213: 6559866203275003173
+    second: Lava_Geyser-Sheet_13
+  - first:
+      213: -4196405781764718971
+    second: Lava_Geyser-Sheet_14
+  - first:
+      213: 2124052703483133025
+    second: Lava_Geyser-Sheet_15
+  - first:
+      213: -4149752525781205915
+    second: Lava_Geyser-Sheet_16
+  - first:
+      213: 6155243502066389301
+    second: Lava_Geyser-Sheet_17
+  - first:
+      213: 7268151838857041694
+    second: Lava_Geyser-Sheet_18
+  - first:
+      213: -7086334578817400138
+    second: Lava_Geyser-Sheet_19
+  - first:
+      213: 572260904750388826
+    second: Lava_Geyser-Sheet_20
+  - first:
+      213: 652295410199493083
+    second: Lava_Geyser-Sheet_21
+  - first:
+      213: 1132821163923127861
+    second: Lava_Geyser-Sheet_22
+  - first:
+      213: 1739809859330692411
+    second: Lava_Geyser-Sheet_23
+  - first:
+      213: -6154109560786737248
+    second: Lava_Geyser-Sheet_24
+  - first:
+      213: 1669515519749542698
+    second: Lava_Geyser-Sheet_25
+  - first:
+      213: -6020170625894754088
+    second: Lava_Geyser-Sheet_26
+  - first:
+      213: -5209877664269626579
+    second: Lava_Geyser-Sheet_27
+  - first:
+      213: 1640499248411754926
+    second: Lava_Geyser-Sheet_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a19203388771770800000000000000
+      internalID: 8581460119821818475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6fcd960fdd8e830800000000000000
+      internalID: 4100771485358814880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cd66b4be4f6e3b0800000000000000
+      internalID: -5483426204857476056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dca3e805aea05a0800000000000000
+      internalID: -6554168675979834000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 0
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80e5245b9515b370800000000000000
+      internalID: 8337594042022224010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e03d3df887a75c0800000000000000
+      internalID: -4216925541949567340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 0
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa12364221c6fab90800000000000000
+      internalID: -7228440051730669142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89618b501874aa180800000000000000
+      internalID: -9103385077303732584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 0
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8e68cce8394030800000000000000
+      internalID: 3479374776746545131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c959b5abde5c22ba0800000000000000
+      internalID: -6115107719191226980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 0
+        width: 20
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0f60126db131400800000000000000
+      internalID: 293609007200268483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 0
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ec013901cfd5ea0800000000000000
+      internalID: -5882268390158971378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 0
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77583419fd23c2550800000000000000
+      internalID: 6137336327995360631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 0
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5250c446e83590b50800000000000000
+      internalID: 6559866203275003173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 0
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eb48ccc2f53c5c0800000000000000
+      internalID: -4196405781764718971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 0
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cf15b1ea62a7d10800000000000000
+      internalID: 2124052703483133025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 0
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cf70b601e1966c0800000000000000
+      internalID: -4149752525781205915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 0
+        width: 20
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531d2be6a51db6550800000000000000
+      internalID: 6155243502066389301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 0
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e171da0d699add460800000000000000
+      internalID: 7268151838857041694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 0
+        width: 20
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2850ede3848ad90800000000000000
+      internalID: -7086334578817400138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 0
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a569d7ac24411f700800000000000000
+      internalID: 572260904750388826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 0
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9fe85383b6d0900800000000000000
+      internalID: 652295410199493083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 0
+        width: 20
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ebeadb8d698bf00800000000000000
+      internalID: 1132821163923127861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 0
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35d02269db052810800000000000000
+      internalID: 1739809859330692411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 0
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7a878d5f5389aa0800000000000000
+      internalID: -6154109560786737248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 0
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a235cad058f4b2710800000000000000
+      internalID: 1669515519749542698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 0
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d85d4446be047ca0800000000000000
+      internalID: -6020170625894754088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 0
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2397f11edbc2b7b0800000000000000
+      internalID: -5209877664269626579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lava_Geyser-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1c0ebef5934c610800000000000000
+      internalID: 1640499248411754926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lava_Geyser-Sheet_0: 8581460119821818475
+      Lava_Geyser-Sheet_1: 4100771485358814880
+      Lava_Geyser-Sheet_10: 293609007200268483
+      Lava_Geyser-Sheet_11: -5882268390158971378
+      Lava_Geyser-Sheet_12: 6137336327995360631
+      Lava_Geyser-Sheet_13: 6559866203275003173
+      Lava_Geyser-Sheet_14: -4196405781764718971
+      Lava_Geyser-Sheet_15: 2124052703483133025
+      Lava_Geyser-Sheet_16: -4149752525781205915
+      Lava_Geyser-Sheet_17: 6155243502066389301
+      Lava_Geyser-Sheet_18: 7268151838857041694
+      Lava_Geyser-Sheet_19: -7086334578817400138
+      Lava_Geyser-Sheet_2: -5483426204857476056
+      Lava_Geyser-Sheet_20: 572260904750388826
+      Lava_Geyser-Sheet_21: 652295410199493083
+      Lava_Geyser-Sheet_22: 1132821163923127861
+      Lava_Geyser-Sheet_23: 1739809859330692411
+      Lava_Geyser-Sheet_24: -6154109560786737248
+      Lava_Geyser-Sheet_25: 1669515519749542698
+      Lava_Geyser-Sheet_26: -6020170625894754088
+      Lava_Geyser-Sheet_27: -5209877664269626579
+      Lava_Geyser-Sheet_28: 1640499248411754926
+      Lava_Geyser-Sheet_3: -6554168675979834000
+      Lava_Geyser-Sheet_4: 8337594042022224010
+      Lava_Geyser-Sheet_5: -4216925541949567340
+      Lava_Geyser-Sheet_6: -7228440051730669142
+      Lava_Geyser-Sheet_7: -9103385077303732584
+      Lava_Geyser-Sheet_8: 3479374776746545131
+      Lava_Geyser-Sheet_9: -6115107719191226980
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

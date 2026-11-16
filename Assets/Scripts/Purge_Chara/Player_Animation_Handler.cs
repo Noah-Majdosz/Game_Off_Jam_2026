@@ -16,7 +16,7 @@ public class Player_Animation_Handler : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (attacking == false)
+        if (attacking == false && playerBools.airDashing == false)
         {
             if (!Input.GetKey(KeyCode.LeftArrow) && !Input.GetKey(KeyCode.RightArrow) && playerRB.linearVelocityY == 0f)
             {
@@ -36,7 +36,12 @@ public class Player_Animation_Handler : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.Z))
+        if (playerBools.airDashing == true)
+        {
+            playerAnimations.Play("Purge_Chara_Airdash");
+        }
+
+        if (Input.GetKeyDown(KeyCode.Z) && playerBools.airDashing == false)
         {
             playerAnimations.Play("Purge_Chara_Attack");
             attacking = true;
