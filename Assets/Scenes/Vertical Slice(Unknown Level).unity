@@ -119,6 +119,83 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &1282619
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2081226807}
+    m_Modifications:
+    - target: {fileID: 1484597943781446169, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_Name
+      value: Bouncy Cloud (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3337301452436648297, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: heavenCheck
+      value: 
+      objectReference: {fileID: 600163138}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -27.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6820391985694631789, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: playerRB
+      value: 
+      objectReference: {fileID: 1716793886}
+    - target: {fileID: 6820391985694631789, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: cloudBounce
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6820391985694631789, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+      propertyPath: playerBools
+      value: 
+      objectReference: {fileID: 1716793889}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
 --- !u!1001 &1903623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -446,6 +523,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hell-Only-Rising Lava (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2209457395735445518, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
+      propertyPath: hellCheck
+      value: 
+      objectReference: {fileID: 600163138}
     - target: {fileID: 2339639274338362722, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.66
@@ -1116,6 +1197,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hell-Only-Rising Lava (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2209457395735445518, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
+      propertyPath: hellCheck
+      value: 
+      objectReference: {fileID: 600163138}
     - target: {fileID: 2339639274338362722, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.5
@@ -3999,6 +4084,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1526058767}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &731508792 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
+  m_PrefabInstance: {fileID: 1282619}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &737472883
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6536,7 +6626,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.66
+      value: 23.92
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -8077,11 +8167,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -51.2
+      value: -34.27
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 33.1
+      value: 36.03
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -13685,7 +13775,7 @@ PrefabInstance:
       objectReference: {fileID: 600163138}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -45.58
+      value: -44.7
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14126,7 +14216,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.86
+      value: 11.46
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14328,7 +14418,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.26
+      value: 0.15
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -30518,7 +30608,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -14.53
+      value: -14.2
       objectReference: {fileID: 0}
     - target: {fileID: 6133192521878830468, guid: e08280720d4bd8b489b553cf347708f8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -32810,6 +32900,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hell-Only-Rising Lava
       objectReference: {fileID: 0}
+    - target: {fileID: 2209457395735445518, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
+      propertyPath: hellCheck
+      value: 
+      objectReference: {fileID: 600163138}
     - target: {fileID: 2339639274338362722, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.534723
@@ -32945,19 +33039,11 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 373017344}
-  - {fileID: 512064909}
-  - {fileID: 970028932}
-  - {fileID: 2080096165}
-  - {fileID: 317780598}
-  - {fileID: 1620835699}
-  - {fileID: 1548705266}
-  - {fileID: 961112591}
-  - {fileID: 1628897785}
   - {fileID: 991469751}
   - {fileID: 749865802}
   - {fileID: 1525136111}
   - {fileID: 1356538650}
+  - {fileID: 731508792}
   - {fileID: 493086224}
   - {fileID: 864880817}
   m_Father: {fileID: 0}
