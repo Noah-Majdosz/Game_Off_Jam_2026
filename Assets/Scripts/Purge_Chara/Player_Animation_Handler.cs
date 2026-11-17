@@ -26,7 +26,7 @@ public class Player_Animation_Handler : MonoBehaviour
             {
                 playerAnimations.Play("Purge_Chara_Walk");
             }
-            if (Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true)
+            if ((Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true) && playerBools.counter < 2)
             {
                 playerAnimations.Play("Purge_Chara_Jump");
             }

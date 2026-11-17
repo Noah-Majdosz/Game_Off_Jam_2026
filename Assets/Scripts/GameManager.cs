@@ -8,19 +8,34 @@ using TMPro;
 public class GameManager : MonoBehaviour
 {
     public Demon_Health playerHealth;
+    public Rigidbody2D playerRB;
+    public Transform playerPos;
     public GameObject healthObject;
+    public GameObject winScreen;
     public TMP_Text timerText;
+    private bool stopTimer = false;
     public Image healthImage;
     private float gameTime = 0;
     public Sprite fullHP;
     public Sprite middleHP;
     public Sprite lowHP;
+    public Goal goalBools;
+    public Button winRestartButton;
+    public Button winMenuButton;
+    public Button winNextButton;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
+    void Start()
+    {
+		winRestartButton.onClick.AddListener(Restart);
+    }
     // Update is called once per frame
     void Update()
     {
-        gameTime += Time.deltaTime;
+        if (stopTimer == false)
+        {
+            gameTime += Time.deltaTime;
+        }
         timerText.text = "Timer: " + Mathf.Ceil(gameTime * 100f) / 100f;
         if (playerHealth.Health == 3)
         {
@@ -38,5 +53,18 @@ public class GameManager : MonoBehaviour
         {
             healthObject.SetActive(false);
         }
+
+        if (goalBools.reachedGoal == true)
+        {
+            playerRB.constraints = RigidbodyConstraints2D.FreezePosition;
+            playerPos.position = new Vector3(playerPos.position.x, playerPos.position.y, 10);
+            stopTimer = true;
+            winScreen.SetActive(true);
+            // nextStage.SetActive(true);
+        }
+    }
+    void Restart()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
     }
 }
