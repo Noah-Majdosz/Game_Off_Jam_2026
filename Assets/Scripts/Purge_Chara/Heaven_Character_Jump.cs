@@ -78,6 +78,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("DeathZone"))
         {
+            Debug.Log("HIT!");
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
         }
     }

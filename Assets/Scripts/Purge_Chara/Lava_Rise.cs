@@ -4,9 +4,10 @@ public class Lava_Rise : MonoBehaviour
 
 {
     private Vector3 originalPos;
+    public Animator lavaAnimations;
     private Rigidbody2D rb;
     private Vector3 targetPos;
-    public float riseSpeed = 5f;
+    public float riseSpeed = 10f;
     public float verticalOffSet = 3f;
     public float setRiseTime;
     public float setDownTime;
@@ -31,6 +32,14 @@ public class Lava_Rise : MonoBehaviour
         if (riseTime <= 0)
         {
             riseTime = 0;
+            if (rb.transform.position.y != originalPos.y)
+            {
+                lavaAnimations.Play("Lava_Geyser_Down");
+            }
+            // else
+            // {
+            //     lavaAnimations.Play("Lava_Geyser_Idle");
+            // }
             if (rb.transform.position.y > originalPos.y)
                 {
                     rb.linearVelocityY = -riseSpeed;
@@ -46,6 +55,14 @@ public class Lava_Rise : MonoBehaviour
         if (downTime <= 0)
         {
             downTime = 0;
+            if (rb.transform.position.y != targetPos.y)
+            {
+                lavaAnimations.Play("Lava_Geyser_Up");
+            }
+            // else
+            // {
+            //     lavaAnimations.Play("Lava_Geyser_Stay");
+            // }
             if (rb.transform.position.y < targetPos.y)
                 {
                     rb.linearVelocityY = riseSpeed;
