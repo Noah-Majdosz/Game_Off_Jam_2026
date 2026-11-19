@@ -8,6 +8,7 @@ public class Cloud_Script : MonoBehaviour
     private bool playJump;
     private float jumpTime = 0.3f;
     public Heaven_Character_Jump playerBools;
+    public AudioSource cloudSFX;
 
     // Update is called once per frame
     void FixedUpdate()
@@ -16,6 +17,7 @@ public class Cloud_Script : MonoBehaviour
         {
             playerRB.linearVelocity = new Vector3(0, cloudBounce, 0);
             playJump = true;
+            cloudSFX.Play();
         }
 
         if (playJump == true)

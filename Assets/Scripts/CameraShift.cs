@@ -7,8 +7,7 @@ using TMPro;
 
 public class CameraShift : MonoBehaviour
 {
-    public AudioSource heavenToHellSFX;
-    public AudioSource hellToHeavenSFX;
+    public AudioSource shiftSFX;
     public GameObject heavenArea;
     public GameObject hellArea;
     public KeyCode shiftKey;
@@ -29,6 +28,7 @@ public class CameraShift : MonoBehaviour
         {
             if (inHeaven == true && currentlyShifting == false)
             {
+                shiftSFX.Play();
                 hellArea.SetActive(true);
                 heavenArea.SetActive(false);
                 inHell = true;
@@ -38,6 +38,7 @@ public class CameraShift : MonoBehaviour
 
             if (inHell == true && currentlyShifting == false)
             {
+                shiftSFX.Play();
                 heavenArea.SetActive(true);
                 hellArea.SetActive(false);
                 inHeaven = true;

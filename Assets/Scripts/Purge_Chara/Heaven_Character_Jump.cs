@@ -8,6 +8,7 @@ public class Heaven_Character_Jump : MonoBehaviour
 {
     public Rigidbody2D my_rb;
     public AudioSource airDashSFX;
+    public AudioSource jumpSFX;
     public int counter;
     public  bool canAirDash;
     public float timePassed;
@@ -105,7 +106,7 @@ public class Heaven_Character_Jump : MonoBehaviour
                 my_rb.linearVelocityY = jumpForce;
                 // my_rb.AddForce(Vector2.up * jumpForce * Time.deltaTime, ForceMode2D.Impulse);
                 counter += 1;
-                airDashSFX.Play();
+                jumpSFX.Play();
             }
         }
 
