@@ -674,7 +674,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8587800255140447487, guid: a6deec39a3f2f044cbd48145b49b63f5, type: 3}
-  m_Color: {r: 0.42452818, g: 1, b: 1, a: 0.7921569}
+  m_Color: {r: 0.6392157, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -19663,6 +19663,10 @@ PrefabInstance:
       propertyPath: heavenArea
       value: 
       objectReference: {fileID: 1340371727}
+    - target: {fileID: 1402749367501695842, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: setShiftTime
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 1424315076124746920, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_Name
       value: Heaven_Character
@@ -19679,13 +19683,17 @@ PrefabInstance:
       propertyPath: jumpForce
       value: 12
       objectReference: {fileID: 0}
+    - target: {fileID: 5180383095249867029, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: m_Volume
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -52.7
+      value: -52.82
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 33.9
+      value: 33.03
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -33184,7 +33192,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8587800255140447487, guid: a6deec39a3f2f044cbd48145b49b63f5, type: 3}
-  m_Color: {r: 0.42452818, g: 1, b: 1, a: 0.7921569}
+  m_Color: {r: 0.6392157, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
@@ -35509,11 +35517,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 400542963389664518, guid: db8560a5c841fca478745f4ad68f869c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 33.88
+      value: 33.91
       objectReference: {fileID: 0}
     - target: {fileID: 400542963389664518, guid: db8560a5c841fca478745f4ad68f869c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.52
+      value: 11.53
       objectReference: {fileID: 0}
     - target: {fileID: 400542963389664518, guid: db8560a5c841fca478745f4ad68f869c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -36705,6 +36713,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Game Manager + UI
       objectReference: {fileID: 0}
+    - target: {fileID: 7272468927435967539, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8379972650962735541, guid: 0f82726320c28a442abb525a800f77df, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14378941
@@ -37518,7 +37530,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8587800255140447487, guid: a6deec39a3f2f044cbd48145b49b63f5, type: 3}
-  m_Color: {r: 0.42452818, g: 1, b: 1, a: 0.7921569}
+  m_Color: {r: 0.6392157, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2

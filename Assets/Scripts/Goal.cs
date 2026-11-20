@@ -17,7 +17,10 @@ public class Goal : MonoBehaviour
         {
             reachedGoal = true;
         }
+    }
 
+    private void Update()
+    {
         if (areaCheck.inHeaven == true && reachedGoal == false)
         {
             goalSR.sprite = heavenClosed;

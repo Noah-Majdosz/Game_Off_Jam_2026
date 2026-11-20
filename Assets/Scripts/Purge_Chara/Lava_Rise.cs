@@ -5,6 +5,7 @@ public class Lava_Rise : MonoBehaviour
 {
     private Vector3 originalPos;
     public Animator lavaAnimations;
+    public BoxCollider2D boxCollider;
     private Rigidbody2D rb;
     private Vector3 targetPos;
     public float riseSpeed = 10f;

@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class Demon_Health : MonoBehaviour
 {
     public int Health = 3;
+    public AudioSource hitSFX;
     public Rigidbody2D demonRB;
     public SpriteRenderer playerSprite;
     private Color normalColor;
@@ -22,6 +23,7 @@ public class Demon_Health : MonoBehaviour
         {
            Health -= 1;
            justHit = true;
+           hitSFX.Play();
         }
     }
     // Update is called once per frame

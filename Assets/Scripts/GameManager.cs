@@ -13,6 +13,8 @@ public class GameManager : MonoBehaviour
     public GameObject healthObject;
     public GameObject winScreen;
     public TMP_Text timerText;
+    public GameObject UI;
+    public TMP_Text finalTime;
     private bool stopTimer = false;
     public Image healthImage;
     private float gameTime = 0;
@@ -59,7 +61,9 @@ public class GameManager : MonoBehaviour
             playerRB.constraints = RigidbodyConstraints2D.FreezePosition;
             playerPos.position = new Vector3(playerPos.position.x, playerPos.position.y, 10);
             stopTimer = true;
+            finalTime.text = "Your Time: " +  Mathf.Ceil(gameTime * 100f) / 100f;
             winScreen.SetActive(true);
+            UI.SetActive(false);
             // nextStage.SetActive(true);
         }
     }
