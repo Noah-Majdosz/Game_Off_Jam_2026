@@ -66,6 +66,11 @@ public class GameManager : MonoBehaviour
             UI.SetActive(false);
             // nextStage.SetActive(true);
         }
+        
+        if (Input.GetKeyDown(KeyCode.R) == true)
+        {
+            Restart();
+        }
     }
     void Restart()
     {
