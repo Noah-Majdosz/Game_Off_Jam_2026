@@ -12,6 +12,8 @@ public class GameManager : MonoBehaviour
     public Transform playerPos;
     public GameObject healthObject;
     public GameObject winScreen;
+    public GameObject pauseScreen;
+    public AudioSource music;
     public TMP_Text timerText;
     public GameObject UI;
     public TMP_Text finalTime;
@@ -22,6 +24,7 @@ public class GameManager : MonoBehaviour
     public Sprite middleHP;
     public Sprite lowHP;
     public Goal goalBools;
+    public bool paused = false;
     public Button winRestartButton;
     public Button winMenuButton;
     public Button winNextButton;
@@ -71,6 +74,25 @@ public class GameManager : MonoBehaviour
         {
             Restart();
         }
+
+        if (Input.GetKeyDown(KeyCode.P) == true && goalBools.reachedGoal == false)                                                                                       
+        {                                                                  
+            if (Time.timeScale != 0)
+            {
+                Time.timeScale = 0;
+                paused = true;
+                pauseScreen.SetActive(true);
+                Debug.Log("PAUSED");
+                music.Pause();
+            }  
+            else
+            {
+                pauseScreen.SetActive(false);
+                paused = false;
+                Time.timeScale = 1;
+                music.UnPause();
+            }                                                                      
+        } 		
     }
     void Restart()
     {

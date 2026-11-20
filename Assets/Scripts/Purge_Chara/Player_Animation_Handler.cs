@@ -8,6 +8,7 @@ public class Player_Animation_Handler : MonoBehaviour
     public SpriteRenderer playerSR;
     private bool attacking = false;
     private float attackTime = 0.6f;
+    public GameManager gameManagerBools;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,6 +19,10 @@ public class Player_Animation_Handler : MonoBehaviour
     {
         if (attacking == false && playerBools.airDashing == false)
         {
+            if ((Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true) && playerBools.counter < 1)
+            {
+                playerAnimations.Play("Purge_Chara_Jump");
+            }
             if (!Input.GetKey(KeyCode.LeftArrow) && !Input.GetKey(KeyCode.RightArrow) && playerRB.linearVelocityY == 0f)
             {
                 playerAnimations.Play("Purge_Chara_Stand");
@@ -25,10 +30,6 @@ public class Player_Animation_Handler : MonoBehaviour
             if ((playerRB.linearVelocityX > 0f || playerRB.linearVelocityX < 0f) && playerRB.linearVelocityY == 0f)
             {
                 playerAnimations.Play("Purge_Chara_Walk");
-            }
-            if ((Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true) && playerBools.counter < 2)
-            {
-                playerAnimations.Play("Purge_Chara_Jump");
             }
             if (playerRB.linearVelocityY < 0f)
             {

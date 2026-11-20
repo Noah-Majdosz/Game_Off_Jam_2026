@@ -9,6 +9,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     public Rigidbody2D my_rb;
     public AudioSource airDashSFX;
     public AudioSource jumpSFX;
+    public GameManager gameManagerBools;
     public int counter;
     public  bool canAirDash;
     public float timePassed;
@@ -35,7 +36,7 @@ public class Heaven_Character_Jump : MonoBehaviour
                 canJump = true;
                 canAirDash = true;
                 grounded = true;
-                print("grounded");
+                Debug.Log("grounded");
             }
         }
     
@@ -59,13 +60,30 @@ public class Heaven_Character_Jump : MonoBehaviour
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
         }
     }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
+        {
+            Vector3 normal = collision.GetContact(0).normal;
+            if (normal == Vector3.up)
+            {
+                counter = 0;
+                canJump = true;
+                canAirDash = true;
+                grounded = true;
+                Debug.Log("grounded");
+            }
+        }
+    
+    }
     private void OnCollisionExit2D(Collision2D collision)
     {
         if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
         {
             grounded = false;
             justLeft = true;
-            print("left the ground");
+            Debug.Log("UNgrounded");
         }
 
         if (collision.gameObject.tag == ("Cloud"))
@@ -79,12 +97,12 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("DeathZone"))
         {
-            Debug.Log("HIT!");
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
         }
     }
-    void Update()
+    void LateUpdate()
     {
+
         // if (justLeft == true)
         // {
         //     my_rb.AddForce(Vector2.down * Time.deltaTime, ForceMode2D.Impulse);
@@ -118,7 +136,6 @@ public class Heaven_Character_Jump : MonoBehaviour
                 {  
                     airDashing = true;
                     my_rb.gravityScale = 0;
-                    Debug.Log("EWKDQJKJD#WQ");
                 }
                 if (isRight == true)
                 {
@@ -146,9 +163,9 @@ public class Heaven_Character_Jump : MonoBehaviour
             }
          }
         
-        if (counter >= 2)
+        if (counter >= 1)
         {
-            counter = 2;
+            counter = 1;
             canJump = false;
             // timePassed += Time.deltaTime;
             // if (timePassed >= timeThreshold)

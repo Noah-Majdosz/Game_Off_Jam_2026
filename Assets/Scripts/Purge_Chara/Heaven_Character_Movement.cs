@@ -7,11 +7,11 @@ public class Heaven_Character_Movement : MonoBehaviour
     public float moveSpeed;
     public float maxMoveSpeed;
     public Rigidbody2D my_rb;
+    public GameManager gameManagerBools;
 
 
     void Update()
     {
-
         if (Input.GetKey(KeyCode.RightArrow) && jumpCount.airDashing == false)
         {
             // Debug.Log("Right Arrow Pressed!");
