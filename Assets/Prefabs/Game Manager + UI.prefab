@@ -940,7 +940,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1577,6 +1577,7 @@ MonoBehaviour:
   middleHP: {fileID: -7912111985362126381, guid: 4ae8bfee0e6a3be4e89f0d953c1dbfbd, type: 3}
   lowHP: {fileID: 731022870, guid: 4ae8bfee0e6a3be4e89f0d953c1dbfbd, type: 3}
   goalBools: {fileID: 0}
+  paused: 0
   winRestartButton: {fileID: 3515593940012907810}
   winMenuButton: {fileID: 2426276671612374199}
   winNextButton: {fileID: 4218762295983963981}

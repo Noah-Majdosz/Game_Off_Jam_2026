@@ -4,6 +4,7 @@ public class Player_Animation_Handler : MonoBehaviour
 {
     public Animator playerAnimations;
     public Heaven_Character_Jump playerBools;
+    public Demon_Health HP;
     public Rigidbody2D playerRB;
     public SpriteRenderer playerSR;
     private bool attacking = false;
@@ -16,6 +17,8 @@ public class Player_Animation_Handler : MonoBehaviour
 
     // Update is called once per frame
     void Update()
+    {
+    if (HP.Health > 0)
     {
         if (attacking == false && playerBools.airDashing == false)
         {
@@ -58,7 +61,7 @@ public class Player_Animation_Handler : MonoBehaviour
         }
         Flip_Sprite();
     }
-
+    }
     void Flip_Sprite()
     {
         if (Input.GetKeyDown(KeyCode.LeftArrow))

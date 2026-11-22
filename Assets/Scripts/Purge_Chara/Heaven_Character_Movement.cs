@@ -6,11 +6,24 @@ public class Heaven_Character_Movement : MonoBehaviour
     public Heaven_Character_Jump jumpCount;
     public float moveSpeed;
     public float maxMoveSpeed;
+    public Demon_Health HP;
     public Rigidbody2D my_rb;
     public GameManager gameManagerBools;
 
 
     void Update()
+    {
+        if (Input.GetKeyUp(KeyCode.LeftArrow))
+        {
+            my_rb.linearVelocityX = 0f;
+        }
+
+        if (Input.GetKeyUp(KeyCode.RightArrow))
+        {
+            my_rb.linearVelocityX = 0f;
+        }
+        
+    if (HP.Health > 0)
     {
         if (Input.GetKey(KeyCode.RightArrow) && jumpCount.airDashing == false)
         {
@@ -24,16 +37,7 @@ public class Heaven_Character_Movement : MonoBehaviour
             my_rb.linearVelocityX = -moveSpeed;
         }
 
-        if (Input.GetKeyUp(KeyCode.LeftArrow))
-        {
-            my_rb.linearVelocityX = 0f;
-        }
-
-        if (Input.GetKeyUp(KeyCode.RightArrow))
-        {
-            my_rb.linearVelocityX = 0f;
-        }
-
+    }
     }
 
     void FixedUpdate()

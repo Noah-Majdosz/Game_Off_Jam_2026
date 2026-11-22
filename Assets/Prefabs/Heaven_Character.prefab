@@ -149,7 +149,9 @@ MonoBehaviour:
   jumpCount: {fileID: 2157344814731287799}
   moveSpeed: 7
   maxMoveSpeed: 15
+  HP: {fileID: 8892783170479300784}
   my_rb: {fileID: 4438208656938694112}
+  gameManagerBools: {fileID: 0}
 --- !u!114 &2157344814731287799
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165,6 +167,8 @@ MonoBehaviour:
   my_rb: {fileID: 4438208656938694112}
   airDashSFX: {fileID: 8342427292863054449}
   jumpSFX: {fileID: 5359937144071615481}
+  gameManagerBools: {fileID: 0}
+  HP: {fileID: 8892783170479300784}
   counter: 0
   canAirDash: 0
   timePassed: 0
@@ -251,7 +255,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Demon_Health
   Health: 3
+  playerTransform: {fileID: 7354806342366478544}
+  swapToHeaven: {fileID: 1402749367501695842}
+  startPos: {x: 0, y: 0, z: 0}
   hitSFX: {fileID: 1135418744483649687}
+  deathAnimation: {fileID: 5106884816307373933}
   demonRB: {fileID: 4438208656938694112}
   playerSprite: {fileID: 1622948937961257577}
   setInviniciblityFrames: 0.7
@@ -291,8 +299,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   playerAnimations: {fileID: 5106884816307373933}
   playerBools: {fileID: 2157344814731287799}
+  HP: {fileID: 8892783170479300784}
   playerRB: {fileID: 4438208656938694112}
   playerSR: {fileID: 1622948937961257577}
+  gameManagerBools: {fileID: 0}
 --- !u!1 &2043645760120703352
 GameObject:
   m_ObjectHideFlags: 0
@@ -1391,6 +1401,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 8207976291677047024}
   m_SourcePrefab: {fileID: 100100000, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
+--- !u!114 &1402749367501695842 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5073188864426726437, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}
+  m_PrefabInstance: {fileID: 6129407316376223559}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5736735417880690333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 634d1c49eb19bee4ab88ac1d953343d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!4 &1837474216673231104 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5516912198371753543, guid: 4f568afbc6121134cb374efedd83d38d, type: 3}

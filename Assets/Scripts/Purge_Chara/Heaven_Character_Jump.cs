@@ -10,6 +10,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     public AudioSource airDashSFX;
     public AudioSource jumpSFX;
     public GameManager gameManagerBools;
+    public Demon_Health HP;
     public int counter;
     public  bool canAirDash;
     public float timePassed;
@@ -57,7 +58,7 @@ public class Heaven_Character_Jump : MonoBehaviour
         {
             canJump = true;
             canAirDash = true;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+            HP.Health = 0;                                                                        
         }
     }
 
@@ -98,12 +99,15 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("DeathZone"))
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+            canJump = true;
+            canAirDash = true;
+            HP.Health = 0;                                                                            
         }
     }
     void LateUpdate()
     {
-
+    if (HP.Health > 0)
+    {
         // if (justLeft == true)
         // {
         //     my_rb.AddForce(Vector2.down * Time.deltaTime, ForceMode2D.Impulse);
@@ -176,6 +180,7 @@ public class Heaven_Character_Jump : MonoBehaviour
             //     counter = 0;
             // }
         }
+    }
     }
 }
 
