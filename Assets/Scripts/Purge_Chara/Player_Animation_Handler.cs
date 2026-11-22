@@ -19,7 +19,7 @@ public class Player_Animation_Handler : MonoBehaviour
     {
         if (attacking == false && playerBools.airDashing == false)
         {
-            if ((Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true) && playerBools.counter < 1)
+            if ((Input.GetKeyDown(KeyCode.UpArrow) || playerBools.onCloud == true) && playerBools.counter < 2)
             {
                 playerAnimations.Play("Purge_Chara_Jump");
             }

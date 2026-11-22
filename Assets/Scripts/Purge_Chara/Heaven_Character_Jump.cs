@@ -81,6 +81,7 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
         {
+            counter = 1;
             grounded = false;
             justLeft = true;
             Debug.Log("UNgrounded");
@@ -163,9 +164,9 @@ public class Heaven_Character_Jump : MonoBehaviour
             }
          }
         
-        if (counter >= 1)
+        if (counter >= 2)
         {
-            counter = 1;
+            counter = 2;
             canJump = false;
             // timePassed += Time.deltaTime;
             // if (timePassed >= timeThreshold)

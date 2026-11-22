@@ -831,7 +831,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_ColliderPaths.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.size
@@ -25462,6 +25462,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 112900758750272083, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
+      propertyPath: gameManagerBools
+      value: 
+      objectReference: {fileID: 1497881940}
     - target: {fileID: 612010966386333408, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_Depth
       value: 0
@@ -38790,6 +38794,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7194051508253416135, guid: 04be98915cff6f2459dc07de21ca6c35, type: 3}
   m_PrefabInstance: {fileID: 139517106}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1497881940 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4849790291139594935, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+  m_PrefabInstance: {fileID: 2022160598}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12423d38c414a2e4fb9a0ae3c4400620, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &1502462690
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40055,7 +40070,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2087574501
 Transform:
   m_ObjectHideFlags: 0
