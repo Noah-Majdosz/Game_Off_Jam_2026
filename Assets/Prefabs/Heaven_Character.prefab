@@ -256,6 +256,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Demon_Health
   Health: 3
   playerTransform: {fileID: 7354806342366478544}
+  checkpointTransform: {fileID: 0}
   swapToHeaven: {fileID: 1402749367501695842}
   startPos: {x: 0, y: 0, z: 0}
   hitSFX: {fileID: 1135418744483649687}
@@ -446,11 +447,11 @@ GameObject:
   - component: {fileID: 2747398053891700420}
   m_Layer: 0
   m_Name: AttackAreaR
-  m_TagString: Untagged
+  m_TagString: AttackZone
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6382332956424493440
 Transform:
   m_ObjectHideFlags: 0
@@ -602,11 +603,11 @@ GameObject:
   - component: {fileID: 312497750520714210}
   m_Layer: 0
   m_Name: AttackAreaL
-  m_TagString: Untagged
+  m_TagString: AttackZone
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &624417873501728148
 Transform:
   m_ObjectHideFlags: 0
