@@ -20094,6 +20094,71 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
+--- !u!1001 &1319485927
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1237098137887376581, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_Name
+      value: Heaven-Only God Hand
+      objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: heavenCheck
+      value: 
+      objectReference: {fileID: 600163138}
+    - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: heavenCheck
+      value: 
+      objectReference: {fileID: 600163138}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.11
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 41.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
 --- !u!1001 &1321713052
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -132017,3 +132082,4 @@ SceneRoots:
   - {fileID: 2022160598}
   - {fileID: 1799103837}
   - {fileID: 6423842554225639370}
+  - {fileID: 1319485927}

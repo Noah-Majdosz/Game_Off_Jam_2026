@@ -6,6 +6,9 @@ public class GodHand : MonoBehaviour
     public BoxCollider2D boxCollider;
     private Rigidbody2D rb;
     private Vector3 targetPos;
+    public float offset = 3.44f;
+    public CameraShift heavenCheck;
+    public Demon_Health healthCheck;
     public float fallSpeed = -10f;
     public float verticalOffSet = -3f;
     public float setFallTime;
@@ -21,7 +24,8 @@ public class GodHand : MonoBehaviour
         upTime = setUpTime;
         rb = GetComponent<Rigidbody2D>();
         originalPos = new Vector3(rb.transform.position.x, rb.transform.position.y, rb.transform.position.z);
-        Debug.Log(targetPos);
+        targetPos = originalPos;
+        targetPos.y = targetPos.y - offset;
     }
 
     void OnCollisionEnter2D(Collision2D collision)
@@ -35,6 +39,10 @@ public class GodHand : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (rb.transform.position.y <= targetPos.y)
+        {
+            grounded = true;
+        }
         if (fallTime <= 0)
         {
             fallTime = 0;

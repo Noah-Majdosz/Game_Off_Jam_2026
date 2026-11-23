@@ -15,7 +15,7 @@ public class Demon_Health : MonoBehaviour
     private Color normalColor;
     public float setInviniciblityFrames;
     private float inviniciblityFrames;
-    private bool justHit = false;
+    public bool justHit = false;
     private bool reachedCheckpoint;
     private float deathTime = 2f;
 
