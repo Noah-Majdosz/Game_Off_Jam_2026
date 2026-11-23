@@ -9,6 +9,8 @@ TagManager:
   - Spikes
   - Enemy
   - DeathZone
+  - Checkpoint
+  - AttackZone
   layers:
   - Default
   - TransparentFX

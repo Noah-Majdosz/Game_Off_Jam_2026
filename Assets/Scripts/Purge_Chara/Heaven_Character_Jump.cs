@@ -9,6 +9,8 @@ public class Heaven_Character_Jump : MonoBehaviour
     public Rigidbody2D my_rb;
     public AudioSource airDashSFX;
     public AudioSource jumpSFX;
+    public GameManager gameManagerBools;
+    public Demon_Health HP;
     public int counter;
     public  bool canAirDash;
     public float timePassed;
@@ -35,7 +37,7 @@ public class Heaven_Character_Jump : MonoBehaviour
                 canJump = true;
                 canAirDash = true;
                 grounded = true;
-                print("grounded");
+                Debug.Log("grounded");
             }
         }
     
@@ -56,16 +58,34 @@ public class Heaven_Character_Jump : MonoBehaviour
         {
             canJump = true;
             canAirDash = true;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+            HP.Health = 0;                                                                        
         }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
+        {
+            Vector3 normal = collision.GetContact(0).normal;
+            if (normal == Vector3.up)
+            {
+                counter = 0;
+                canJump = true;
+                canAirDash = true;
+                grounded = true;
+                Debug.Log("grounded");
+            }
+        }
+    
     }
     private void OnCollisionExit2D(Collision2D collision)
     {
         if (collision.gameObject.tag == ("Ground") || collision.gameObject.tag == ("Enemy"))
         {
+            counter = 1;
             grounded = false;
             justLeft = true;
-            print("left the ground");
+            Debug.Log("UNgrounded");
         }
 
         if (collision.gameObject.tag == ("Cloud"))
@@ -79,11 +99,14 @@ public class Heaven_Character_Jump : MonoBehaviour
     {
         if (collision.gameObject.tag == ("DeathZone"))
         {
-            Debug.Log("HIT!");
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+            canJump = true;
+            canAirDash = true;
+            HP.Health = 0;                                                                            
         }
     }
-    void Update()
+    void LateUpdate()
+    {
+    if (HP.Health > 0)
     {
         // if (justLeft == true)
         // {
@@ -118,7 +141,6 @@ public class Heaven_Character_Jump : MonoBehaviour
                 {  
                     airDashing = true;
                     my_rb.gravityScale = 0;
-                    Debug.Log("EWKDQJKJD#WQ");
                 }
                 if (isRight == true)
                 {
@@ -158,6 +180,7 @@ public class Heaven_Character_Jump : MonoBehaviour
             //     counter = 0;
             // }
         }
+    }
     }
 }
 
