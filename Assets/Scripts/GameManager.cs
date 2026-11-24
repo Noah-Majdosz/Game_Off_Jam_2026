@@ -8,6 +8,7 @@ using TMPro;
 public class GameManager : MonoBehaviour
 {
     public Demon_Health playerHealth;
+    public AudioSource pauseSFX;
     public Rigidbody2D playerRB;
     public Transform playerPos;
     public GameObject healthObject;
@@ -62,7 +63,8 @@ public class GameManager : MonoBehaviour
         if (goalBools.reachedGoal == true)
         {
             playerRB.constraints = RigidbodyConstraints2D.FreezePosition;
-            playerPos.position = new Vector3(playerPos.position.x, playerPos.position.y, 10);
+            playerRB.gravityScale = 0;
+            playerPos.position = new Vector3(playerPos.position.x, playerPos.position.y, 50);
             stopTimer = true;
             finalTime.text = "Your Time: " +  Mathf.Ceil(gameTime * 100f) / 100f;
             winScreen.SetActive(true);
@@ -76,7 +78,8 @@ public class GameManager : MonoBehaviour
         }
 
         if (Input.GetKeyDown(KeyCode.P) == true && goalBools.reachedGoal == false)                                                                                       
-        {                                                                  
+        {         
+            pauseSFX.Play();                                                      
             if (Time.timeScale != 0)
             {
                 Time.timeScale = 0;

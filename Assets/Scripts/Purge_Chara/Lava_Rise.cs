@@ -6,6 +6,8 @@ public class Lava_Rise : MonoBehaviour
     private Vector3 originalPos;
     public Animator lavaAnimations;
     public BoxCollider2D boxCollider;
+    public AudioSource geyserSFX = null;
+    private bool playedSFX = false;
     private Rigidbody2D rb;
     private Vector3 targetPos;
     public float riseSpeed = 10f;
@@ -36,6 +38,11 @@ public class Lava_Rise : MonoBehaviour
             if (rb.transform.position.y != originalPos.y)
             {
                 lavaAnimations.Play("Lava_Geyser_Down");
+               if (playedSFX == false && geyserSFX != null && boxCollider.enabled == true)
+                {
+                geyserSFX.Play();
+                playedSFX = true;
+                }
             }
             // else
             // {
@@ -45,6 +52,7 @@ public class Lava_Rise : MonoBehaviour
                 {
                     rb.linearVelocityY = -riseSpeed;
                     downTime = setDownTime;
+                    playedSFX = false;
                 }
             else
                 {
@@ -59,6 +67,11 @@ public class Lava_Rise : MonoBehaviour
             if (rb.transform.position.y != targetPos.y)
             {
                 lavaAnimations.Play("Lava_Geyser_Up");
+               if (playedSFX == false && geyserSFX != null && boxCollider.enabled == true)
+                {
+                geyserSFX.Play();
+                playedSFX = true;
+                }
             }
             // else
             // {
@@ -68,6 +81,7 @@ public class Lava_Rise : MonoBehaviour
                 {
                     rb.linearVelocityY = riseSpeed;
                     riseTime = setRiseTime;
+                    playedSFX = false;
                 }
             else
                 {
