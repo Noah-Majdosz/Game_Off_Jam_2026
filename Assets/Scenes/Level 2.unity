@@ -509,6 +509,71 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
   m_PrefabInstance: {fileID: 348895300}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &106568972
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 121537325}
+    m_Modifications:
+    - target: {fileID: 1237098137887376581, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_Name
+      value: Heaven-Only God Hand (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: heavenCheck
+      value: 
+      objectReference: {fileID: 600163138}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 11.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
 --- !u!1001 &112638396
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -686,6 +751,7 @@ Transform:
   - {fileID: 1284451533}
   - {fileID: 855200835}
   - {fileID: 1808541872}
+  - {fileID: 1169208335}
   - {fileID: 489236933}
   m_Father: {fileID: 2081226807}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1534,6 +1600,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
@@ -1788,6 +1858,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 8.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
@@ -1976,17 +2050,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
       objectReference: {fileID: 600163138}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -23.71
+      value: -23.699999
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.27
+      value: 11.225
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3233,7 +3311,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_ColliderPaths.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.size
@@ -16363,13 +16441,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
       objectReference: {fileID: 600163138}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.359999
+      value: -6.61
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.y
@@ -17438,6 +17520,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d3dea67f84be7ec4380a885821c237f6, type: 3}
+--- !u!4 &1169208335 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+  m_PrefabInstance: {fileID: 106568972}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1170296782
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18174,6 +18261,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
@@ -18326,11 +18417,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -50.09
+      value: -30.55
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 45.18
+      value: 8.2
       objectReference: {fileID: 0}
     - target: {fileID: 7354806342366478544, guid: 3c9fcb48ac11c5145a20f449e464a61b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -32077,6 +32168,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
@@ -32324,6 +32419,10 @@ PrefabInstance:
     - target: {fileID: 1237098137887376581, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_Name
       value: Heaven-Only God Hand (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
@@ -34372,17 +34471,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
       objectReference: {fileID: 600163138}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -27.22
+      value: -27.21
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.27
+      value: 11.225
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34626,13 +34729,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
       objectReference: {fileID: 600163138}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.87
+      value: -3.63
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.y
@@ -35445,6 +35552,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Game Manager + UI
       objectReference: {fileID: 0}
+    - target: {fileID: 5009364716554954682, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8379972650962735541, guid: 0f82726320c28a442abb525a800f77df, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14378941
@@ -35690,17 +35801,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heaven-Only God Hand (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 3705190889521128231, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
+      propertyPath: offset
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5367835984407259421, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: heavenCheck
       value: 
       objectReference: {fileID: 600163138}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -20.22
+      value: -20.21
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.27
+      value: 11.225
       objectReference: {fileID: 0}
     - target: {fileID: 8349404710815965849, guid: 1a99f1f84524f824881d6000b4305090, type: 3}
       propertyPath: m_LocalPosition.z
@@ -35915,7 +36030,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2087574501
 Transform:
   m_ObjectHideFlags: 0
@@ -50644,7 +50759,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1021990760335336406, guid: 2b83eb61e46687045a2b57008a47e645, type: 3}
       propertyPath: m_ColliderPaths.Array.size
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1021990760335336406, guid: 2b83eb61e46687045a2b57008a47e645, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.size
@@ -61612,7 +61727,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2549879104620516855, guid: 2b83eb61e46687045a2b57008a47e645, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5150906223197975405, guid: 2b83eb61e46687045a2b57008a47e645, type: 3}
       propertyPath: m_Size.x

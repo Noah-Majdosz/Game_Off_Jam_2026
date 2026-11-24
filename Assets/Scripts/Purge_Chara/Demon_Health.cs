@@ -42,6 +42,12 @@ public class Demon_Health : MonoBehaviour
             startPos = new Vector3(checkpointTransform.position.x, checkpointTransform.position.y, playerTransform.position.z);
             reachedCheckpoint = true;
         }
+        if (collision.gameObject.tag == ("Enemy") && justHit == false)
+        {
+           Health -= 1;
+           justHit = true;
+           hitSFX.Play();
+        }
     }
     // Update is called once per frame
     void Update()

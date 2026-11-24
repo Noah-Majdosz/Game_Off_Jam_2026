@@ -7,8 +7,6 @@ public class GodHand : MonoBehaviour
     private Rigidbody2D rb;
     private Vector3 targetPos;
     public float offset = 3.44f;
-    public CameraShift heavenCheck;
-    public Demon_Health healthCheck;
     public float fallSpeed = -10f;
     public float verticalOffSet = -3f;
     public float setFallTime;
