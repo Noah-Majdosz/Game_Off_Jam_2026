@@ -5,12 +5,24 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Vertical Slice(Unknown Level).unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: c8c30ee9a3b59d340bead60daff0e722
+  - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: 2a101bca2e93e4549b06600162c7c3ee
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: 69a183d8862c65345bf731fb1b4e9c5f
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
     guid: d35b037b6da981044ab9e02850369818
+  - enabled: 0
+    path: Assets/Scenes/Tutorial.unity
+    guid: cd5427f53e7d0004a9d6033015a7a58a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

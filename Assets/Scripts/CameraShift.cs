@@ -7,6 +7,7 @@ using TMPro;
 
 public class CameraShift : MonoBehaviour
 {
+    public Goal goalBools; 
     public AudioSource shiftSFX;
     public GameObject heavenArea;
     public GameObject hellArea;
@@ -24,6 +25,9 @@ public class CameraShift : MonoBehaviour
 
     void Update()
     {
+    if (goalBools.reachedGoal == false)
+    {
+
         if (Input.GetKeyDown(shiftKey))
         {
             if (inHeaven == true && currentlyShifting == false)
@@ -112,4 +116,5 @@ public class CameraShift : MonoBehaviour
 
     //     }
     // }
+    }
 }

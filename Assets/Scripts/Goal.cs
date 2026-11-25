@@ -7,8 +7,8 @@ public class Goal : MonoBehaviour
     public Sprite heavenOpened;
     public Sprite hellClosed;
     public Sprite hellOpened;
+    public string place = "Heaven";
     public CameraShift areaCheck;
-
     public bool reachedGoal = false;
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -23,21 +23,25 @@ public class Goal : MonoBehaviour
     {
         if (areaCheck.inHeaven == true && reachedGoal == false)
         {
+            place = "Heaven";
             goalSR.sprite = heavenClosed;
         }
 
         if (areaCheck.inHeaven == false && reachedGoal == false)
         {
+            place = "Hell";
             goalSR.sprite = hellClosed;
         }
 
         if (areaCheck.inHeaven == true && reachedGoal == true)
         {
+            place = "Heaven";
             goalSR.sprite = heavenOpened;
         }
 
         if (areaCheck.inHeaven == false && reachedGoal == true)
         {
+            place = "Hell";
             goalSR.sprite = hellOpened;
         }
     }

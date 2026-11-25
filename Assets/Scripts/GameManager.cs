@@ -20,6 +20,9 @@ public class GameManager : MonoBehaviour
     public TMP_Text finalTime;
     private bool stopTimer = false;
     public Image healthImage;
+    public Image winImage;
+    public Sprite heavenWin;
+    public Sprite hellWin;
     private float gameTime = 0;
     public Sprite fullHP;
     public Sprite middleHP;
@@ -29,15 +32,29 @@ public class GameManager : MonoBehaviour
     public Button winRestartButton;
     public Button winMenuButton;
     public Button winNextButton;
+    public Button pauseRestartButton;
+    public Button pauseMenuButton;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     void Start()
     {
 		winRestartButton.onClick.AddListener(Restart);
+        winMenuButton.onClick.AddListener(Menu);
+        winNextButton.onClick.AddListener(NextLevel);
+        pauseMenuButton.onClick.AddListener(Menu);
+		pauseRestartButton.onClick.AddListener(Restart);
     }
     // Update is called once per frame
     void Update()
     {
+        if (goalBools.place == "Heaven")
+        {
+            winImage.sprite = heavenWin;
+        }
+        if (goalBools.place == "Hell")
+        {
+            winImage.sprite = hellWin;
+        }
         if (stopTimer == false)
         {
             gameTime += Time.deltaTime;
@@ -100,6 +117,17 @@ public class GameManager : MonoBehaviour
     }
     void Restart()
     {
+        Time.timeScale = 1;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);                                                                            
+    }
+    void Menu()
+    {
+        Time.timeScale = 1;
+        SceneManager.LoadScene("MainMenu");
+    }
+    void NextLevel()
+    {
+        Time.timeScale = 1;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);                                                                       
     }
 }

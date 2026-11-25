@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 8473851f9745b9d4398d8883b23a2fae
+guid: 6c8148d7fad61db42bf80ec9f0512187
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5669765582528693338
-    second: Purge-UI-Buttons_0
+      213: -281686165174503087
+    second: Purge_UI_buttons_0
   - first:
-      213: -4807035735185076576
-    second: Purge-UI-Buttons_1
+      213: -7277750728386267606
+    second: Purge_UI_buttons_1
   - first:
-      213: -4176891819974981706
-    second: Purge-UI-Buttons_2
+      213: 769004726736422820
+    second: Purge_UI_buttons_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -57,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -81,7 +81,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -119,67 +119,45 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Purge-UI-Buttons_0
+      name: Purge_UI_buttons_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 107
+        width: 164
         height: 57
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6ab34ad0e32f051b0800000000000000
-      internalID: -5669765582528693338
+      spriteID: 159b1aadcef371cf0800000000000000
+      internalID: -281686165174503087
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purge-UI-Buttons_1
+      name: Purge_UI_buttons_1
       rect:
         serializedVersion: 2
-        x: 105
-        y: 15
-        width: 157
-        height: 35
+        x: 164
+        y: 0
+        width: 164
+        height: 57
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0ae4fa5b77af94db0800000000000000
-      internalID: -4807035735185076576
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purge-UI-Buttons_2
-      rect:
-        serializedVersion: 2
-        x: 169
-        y: 49
-        width: 29
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b708251503b806c0800000000000000
-      internalID: -4176891819974981706
+      spriteID: a2632be854c300b90800000000000000
+      internalID: -7277750728386267606
       vertices: []
       indices: 
       edges: []
@@ -188,7 +166,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f2898fbc4b2316f49891757862fc7e06
     internalID: 0
     vertices: []
     indices: 
@@ -196,11 +174,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":164.0,"y":57.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Purge-UI-Buttons_0: -5669765582528693338
-      Purge-UI-Buttons_1: -4807035735185076576
-      Purge-UI-Buttons_2: -4176891819974981706
+      Purge_UI_buttons_0: -281686165174503087
+      Purge_UI_buttons_1: -7277750728386267606
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
