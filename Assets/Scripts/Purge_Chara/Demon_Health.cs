@@ -27,7 +27,17 @@ public class Demon_Health : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == ("Enemy") && justHit == false)
+        if (collision.gameObject.tag == ("Enemy") && justHit == false && Health > 0)
+        {
+           Health -= 1;
+           justHit = true;
+           hitSFX.Play();
+        }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == ("Enemy") && justHit == false && Health > 0)
         {
            Health -= 1;
            justHit = true;

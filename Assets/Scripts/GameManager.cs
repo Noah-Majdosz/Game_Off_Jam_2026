@@ -45,6 +45,7 @@ public class GameManager : MonoBehaviour
         timerText.text = "Timer: " + Mathf.Ceil(gameTime * 100f) / 100f;
         if (playerHealth.Health == 3)
         {
+            healthObject.SetActive(true);
             healthImage.sprite = fullHP;
         }
         else if (playerHealth.Health == 2)

@@ -1,0 +1,42 @@
+using UnityEngine;
+
+public class Heaven_Crumbling_Platform : MonoBehaviour
+{
+    public float crumbleTime;
+    public GameObject platform;
+    public Animator animations;
+    private bool crumbling = false;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    public void Start()
+    {
+        animations.Play("Heaven_Crumble_Idle");
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == ("Player"))
+        {
+            Vector3 normal = collision.GetContact(0).normal;
+            if (normal == Vector3.down)
+            {
+                crumbling = true;
+                Debug.Log("CRUMBLING");
+            }
+        }
+    }
+
+    private void Update()
+    {
+        if (crumbling == true && crumbleTime > 0)
+        {
+            crumbleTime -= Time.deltaTime;
+            animations.Play("Heaven_Crumbling_Platform");
+        }
+
+        if (crumbleTime <= 0)
+        {
+            Destroy(platform);
+        }
+    }
+}

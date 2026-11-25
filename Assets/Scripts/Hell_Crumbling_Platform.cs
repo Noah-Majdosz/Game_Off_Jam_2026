@@ -1,11 +1,17 @@
 using UnityEngine;
 
-public class Crumbling_Platform : MonoBehaviour
+public class Hell_Crumbling_Platform : MonoBehaviour
 {
     public float crumbleTime;
     public GameObject platform;
+    public Animator animations;
     private bool crumbling;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    public void Start()
+    {
+        animations.Play("Hell_Crumbling_Idle");
+    }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -15,6 +21,7 @@ public class Crumbling_Platform : MonoBehaviour
             if (normal == Vector3.down)
             {
                 crumbling = true;
+                Debug.Log("CRUMBLING");
             }
         }
     }
@@ -24,6 +31,7 @@ public class Crumbling_Platform : MonoBehaviour
         if (crumbling == true && crumbleTime > 0)
         {
             crumbleTime -= Time.deltaTime;
+            animations.Play("Hell_Crumbling_Platform");
         }
 
         if (crumbleTime <= 0)
@@ -32,3 +40,4 @@ public class Crumbling_Platform : MonoBehaviour
         }
     }
 }
+
