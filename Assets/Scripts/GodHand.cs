@@ -6,6 +6,9 @@ public class GodHand : MonoBehaviour
     public BoxCollider2D boxCollider;
     private Rigidbody2D rb;
     private Vector3 targetPos;
+    public AudioSource fallSFX;
+    public Heaven_Check heavenCheck;
+    private bool justFell = false;
     public float offset = 3.44f;
     public float fallSpeed = -10f;
     public float verticalOffSet = -3f;
@@ -44,6 +47,11 @@ public class GodHand : MonoBehaviour
         if (fallTime <= 0)
         {
             fallTime = 0;
+            if (justFell == false && heavenCheck.godHandCheck == true)
+            {
+                fallSFX.Play();
+                justFell = true;
+            }
             if (grounded == false)
                 {
                     rb.linearVelocityY = fallSpeed;
@@ -63,6 +71,7 @@ public class GodHand : MonoBehaviour
                 {
                     rb.linearVelocityY = -fallSpeed;
                     fallTime = setFallTime;
+                    justFell = false;
                 }
             else
                 {

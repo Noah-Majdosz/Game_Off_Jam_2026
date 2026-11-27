@@ -3,7 +3,8 @@ using UnityEngine;
 public class Heaven_Crumbling_Platform : MonoBehaviour
 {
     public float crumbleTime;
-    public GameObject platform;
+    public float respawnTime = 1f;
+    public BoxCollider2D collider;
     public Animator animations;
     private bool crumbling = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -36,7 +37,17 @@ public class Heaven_Crumbling_Platform : MonoBehaviour
 
         if (crumbleTime <= 0)
         {
-            Destroy(platform);
+            collider.enabled = false;
+            respawnTime -= Time.deltaTime;
+        }
+
+        if (respawnTime <= 0)
+        {
+            collider.enabled = true;
+            animations.Play("Heaven_Crumble_Idle");
+            respawnTime = 3f;
+            crumbleTime = 0.9f;
+            crumbling = false;
         }
     }
 }

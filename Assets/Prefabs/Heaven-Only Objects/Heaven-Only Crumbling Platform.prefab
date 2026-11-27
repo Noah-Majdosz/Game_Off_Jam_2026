@@ -86,11 +86,11 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6537399385552108380, guid: d2c1dc0bedebf7a49a7e4941acbc92cc, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.9885301, g: 1, b: 0.5377357, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 3, y: 2.375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -108,7 +108,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   crumbleTime: 0.9
-  platform: {fileID: 2025466449181829942}
+  respawnTime: 5
+  collider: {fileID: 7159244384830157017}
   animations: {fileID: 5845135990889797653}
 --- !u!61 &7159244384830157017
 BoxCollider2D:
@@ -149,7 +150,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 3, y: 2.375}
-    newSize: {x: 1, y: 1}
+    newSize: {x: 3, y: 2.375}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -169,6 +170,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Heaven_Check
   heavenCheck: {fileID: 0}
+  godHandCheck: 0
 --- !u!95 &5845135990889797653
 Animator:
   serializedVersion: 7
