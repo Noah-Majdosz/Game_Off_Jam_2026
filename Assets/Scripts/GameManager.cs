@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
 {
     public Demon_Health playerHealth;
     public AudioSource pauseSFX;
+    public AudioSource winSFX;
     public Rigidbody2D playerRB;
     public Transform playerPos;
     public GameObject healthObject;
@@ -29,6 +30,7 @@ public class GameManager : MonoBehaviour
     public Sprite lowHP;
     public Goal goalBools;
     public bool paused = false;
+    private bool justWon = false;
     public Button winRestartButton;
     public Button winMenuButton;
     public Button winNextButton;
@@ -85,6 +87,12 @@ public class GameManager : MonoBehaviour
             playerPos.position = new Vector3(playerPos.position.x, playerPos.position.y, 50);
             stopTimer = true;
             finalTime.text = "Your Time: " +  Mathf.Ceil(gameTime * 100f) / 100f;
+            if (justWon == false)
+            {
+                music.Pause();
+                winSFX.Play();
+                justWon = true;
+            }
             winScreen.SetActive(true);
             UI.SetActive(false);
             // nextStage.SetActive(true);

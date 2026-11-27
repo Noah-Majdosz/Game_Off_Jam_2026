@@ -4,6 +4,7 @@ public class CheckPointAnimationHandler : MonoBehaviour
 {
     public Animator animations;
     public BoxCollider2D collider;
+    public AudioSource sfx;
     private float playTime = 0.6f;
     private bool passedCheckpoint = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -32,6 +33,7 @@ public class CheckPointAnimationHandler : MonoBehaviour
         {
             collider.isTrigger = true;
             passedCheckpoint = true;
+            sfx.Play();
         }
     }
 }

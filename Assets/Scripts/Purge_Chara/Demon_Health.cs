@@ -33,6 +33,11 @@ public class Demon_Health : MonoBehaviour
            justHit = true;
            hitSFX.Play();
         }
+        if (collision.gameObject.tag == ("Checkpoint") && reachedCheckpoint == false)
+        {
+            startPos = new Vector3(checkpointTransform.position.x, checkpointTransform.position.y, playerTransform.position.z);
+            reachedCheckpoint = true;
+        }
     }
 
     private void OnCollisionStay2D(Collision2D collision)
@@ -47,11 +52,6 @@ public class Demon_Health : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.tag == ("Checkpoint") && reachedCheckpoint == false)
-        {
-            startPos = new Vector3(checkpointTransform.position.x, checkpointTransform.position.y, playerTransform.position.z);
-            reachedCheckpoint = true;
-        }
         if (collision.gameObject.tag == ("Enemy") && justHit == false)
         {
            Health -= 1;
