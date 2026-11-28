@@ -3556,7 +3556,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_ColliderPaths.Array.size
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 13426009576918476, guid: 69c01a8dd1597184e855542edd3aa634, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.size
@@ -38996,7 +38996,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2087574501
 Transform:
   m_ObjectHideFlags: 0
