@@ -88696,6 +88696,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Game Manager + UI
       objectReference: {fileID: 0}
+    - target: {fileID: 6568235108907212447, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6568235108907212447, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 960
+      objectReference: {fileID: 0}
+    - target: {fileID: 6568235108907212447, guid: 0f82726320c28a442abb525a800f77df, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 540
+      objectReference: {fileID: 0}
     - target: {fileID: 7272468927435967539, guid: 0f82726320c28a442abb525a800f77df, type: 3}
       propertyPath: m_IsActive
       value: 0
