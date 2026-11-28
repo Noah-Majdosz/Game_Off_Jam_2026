@@ -11,6 +11,7 @@ public class EndingManager : MonoBehaviour
     private float buttonAppearTime = 5f;
     public GameObject frame1;
     public GameObject frame2;
+    public GameObject landScape;
     public GameObject menuButtonObject;
     public Rigidbody2D frame2Speed;
     private bool moveFrame2 = false;
@@ -37,13 +38,14 @@ public class EndingManager : MonoBehaviour
             moveFrame2 = true;
         }
 
-        if (moveFrame2 == true && frame2.transform.position.y < 228)
+        if (moveFrame2 == true && frame2.transform.position.y < 79.64)
         {
-            frame2Speed.linearVelocityY = 75f;
+            frame2Speed.linearVelocityY = 1f;
         }
         else
         {
             frame2Speed.linearVelocityY = 0f;
+            moveFrame2 = false;
             buttonAppearTime -= Time.deltaTime;
         }
         if (buttonAppearTime <= 0)

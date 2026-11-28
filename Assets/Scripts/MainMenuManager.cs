@@ -7,6 +7,10 @@ using TMPro;
 
 public class MainMenuManager : MonoBehaviour
 {
+    public GameObject heavenBG;
+    public GameObject hellBG;
+    private bool onHell = false;
+    public KeyCode shiftKey;
     public Button startButton;
     public Button tutorialButton;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -14,11 +18,36 @@ public class MainMenuManager : MonoBehaviour
     {
 		startButton.onClick.AddListener(GameStart);
 		tutorialButton.onClick.AddListener(Tutorial);
+        
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown(shiftKey))
+        {
+            if (onHell == false)
+            {
+                heavenBG.SetActive(false);
+                hellBG.SetActive(true);
+                onHell = true;
+            }
+            else
+            {
+                heavenBG.SetActive(true);
+                hellBG.SetActive(false); 
+                onHell = false;
+            }
+        }
+
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            SceneManager.LoadScene("Ending");                                                                            
+        }
     }
 
     void GameStart()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);                                                                            
+        SceneManager.LoadScene("Level 1");                                                                            
     }
 
     void Tutorial()

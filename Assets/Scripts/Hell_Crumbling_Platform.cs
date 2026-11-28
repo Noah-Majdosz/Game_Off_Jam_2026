@@ -6,7 +6,7 @@ public class Hell_Crumbling_Platform : MonoBehaviour
     public float respawnTime = 1f;
     public BoxCollider2D collider;
     public Animator animations;
-    private bool crumbling;
+    private bool crumbling = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public void Start()
@@ -27,13 +27,12 @@ public class Hell_Crumbling_Platform : MonoBehaviour
         }
     }
 
-    private void Update()
+    private void LateUpdate()
     {
         if (crumbling == true && crumbleTime > 0)
         {
             crumbleTime -= Time.deltaTime;
             animations.Play("Hell_Crumbling_Platform");
-            respawnTime -= Time.deltaTime;
         }
 
         if (crumbleTime <= 0)

@@ -27,7 +27,7 @@ public class Heaven_Crumbling_Platform : MonoBehaviour
         }
     }
 
-    private void Update()
+    private void LateUpdate()
     {
         if (crumbling == true && crumbleTime > 0)
         {

@@ -11,10 +11,15 @@ public class Text_Image_Scroll : MonoBehaviour
     public GameObject[] imagesToFlip;
 
     [Tooltip("Drag the object named 'GameObject' here that you want to turn off.")]
+    
     public GameObject targetGameObject;
     public TMP_Text textIndexDisplay;
     public int indexAmount;
     public Button menuButton;
+    public GameObject heavenBG;
+    public GameObject hellBG;
+    private bool onHell = false;
+    public KeyCode shiftKey;
 
     private int currentIndex = 0; // -1 means all images are currently off
 
@@ -26,6 +31,21 @@ public class Text_Image_Scroll : MonoBehaviour
 
     void Update()
     {
+        if (Input.GetKeyDown(shiftKey))
+        {
+            if (onHell == false)
+            {
+                heavenBG.SetActive(false);
+                hellBG.SetActive(true);
+                onHell = true;
+            }
+            else
+            {
+                heavenBG.SetActive(true);
+                hellBG.SetActive(false); 
+                onHell = false;
+            }
+        }
         // Check if the Space key was pressed (Go Forward)
         if (Input.GetKeyDown(KeyCode.RightArrow))
         {
