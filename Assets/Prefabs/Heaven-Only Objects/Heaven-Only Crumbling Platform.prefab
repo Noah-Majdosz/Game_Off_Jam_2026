@@ -108,7 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   crumbleTime: 0.9
-  respawnTime: 5
+  respawnTime: 3
   collider: {fileID: 7159244384830157017}
   animations: {fileID: 5845135990889797653}
 --- !u!61 &7159244384830157017
