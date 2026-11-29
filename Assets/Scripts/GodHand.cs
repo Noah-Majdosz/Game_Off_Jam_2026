@@ -52,6 +52,10 @@ public class GodHand : MonoBehaviour
                 fallSFX.Play();
                 justFell = true;
             }
+            if (heavenCheck.godHandCheck == false)
+            {
+                fallSFX.Stop();
+            }
             if (grounded == false)
                 {
                     rb.linearVelocityY = fallSpeed;

@@ -132,6 +132,7 @@ MonoBehaviour:
   sfx: {fileID: 3919219427288913088}
   player: {fileID: 0}
   maxDistance: 11
+  maxVolume: 0.1
 --- !u!1 &3957221404928345974
 GameObject:
   m_ObjectHideFlags: 0

@@ -45,7 +45,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: bfc58cff962f74a47a19c0770e426d7b, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.15
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -285,6 +285,7 @@ MonoBehaviour:
   sfx: {fileID: 7870834551720309083}
   sr: {fileID: 5653462908935425621}
   activatedSprite: {fileID: 1714139996757384171, guid: a9d4cf69148bba244a3333be0160960f, type: 3}
+  deactivatedSprite: {fileID: 1639132963, guid: a9d4cf69148bba244a3333be0160960f, type: 3}
 --- !u!114 &1624690026442626239
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class Demon_Health : MonoBehaviour
 {
     public int Health = 3;
+    public AudioSource deathSFX;
     public Transform playerTransform;
     public Transform checkpointTransform;
     public CameraShift swapToHeaven;
@@ -16,6 +17,7 @@ public class Demon_Health : MonoBehaviour
     public float setInviniciblityFrames;
     private float inviniciblityFrames;
     public bool justHit = false;
+    private bool justDied = false;
     private bool reachedCheckpoint;
     private float deathTime = 2f;
 
@@ -76,6 +78,11 @@ public class Demon_Health : MonoBehaviour
         }
         if (Health <= 0)
         {
+            if (justDied == false)
+            {
+                deathSFX.Play();
+            }
+            justDied = true;
             deathAnimation.Play("Purge_Chara_Death");
             deathTime -= Time.deltaTime;                                                                   
         }
@@ -83,6 +90,7 @@ public class Demon_Health : MonoBehaviour
         if (deathTime <= 0)
         {
             Health = 3;
+            justDied = false;
             playerTransform.position = startPos;
             deathTime = 2f;
             swapToHeaven.heavenArea.SetActive(true);

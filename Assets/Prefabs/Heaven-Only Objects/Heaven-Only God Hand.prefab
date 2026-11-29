@@ -110,7 +110,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Heaven_Check
   heavenCheck: {fileID: 0}
-  godHandCheck: 0
+  volumeCheck: 0
 --- !u!114 &3705190889521128231
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -218,7 +218,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadingAudio
   sfx: {fileID: 4976426616223041437}
   player: {fileID: 0}
+  heavenCheck: {fileID: 5367835984407259421}
   maxDistance: 11
+  setMaxVolume: 0.15
 --- !u!1 &8422439559044334716
 GameObject:
   m_ObjectHideFlags: 0
@@ -264,7 +266,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1f51d4aef6a2da748937ea0823a45bc2, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
