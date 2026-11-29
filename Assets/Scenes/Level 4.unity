@@ -533,6 +533,14 @@ PrefabInstance:
       propertyPath: HP
       value: 
       objectReference: {fileID: 1998187667}
+    - target: {fileID: 8264851428118907408, guid: 9084dccde165c3345ab0328ae3d531fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.96311
+      objectReference: {fileID: 0}
+    - target: {fileID: 8264851428118907408, guid: 9084dccde165c3345ab0328ae3d531fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.5508
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -129082,11 +129090,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8477320154715478741, guid: a86af61db76ce0c438a5987a64cbdd38, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.98
+      value: -39.22
       objectReference: {fileID: 0}
     - target: {fileID: 8477320154715478741, guid: a86af61db76ce0c438a5987a64cbdd38, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -58.572098
+      value: 22.91
       objectReference: {fileID: 0}
     - target: {fileID: 8477320154715478741, guid: a86af61db76ce0c438a5987a64cbdd38, type: 3}
       propertyPath: m_LocalPosition.z
