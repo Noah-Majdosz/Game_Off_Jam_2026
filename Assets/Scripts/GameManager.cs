@@ -49,10 +49,10 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.N))
-        {
-            NextLevel();
-        }
+        // if (Input.GetKeyDown(KeyCode.N))
+        // {
+        //     NextLevel();
+        // }
         if (goalBools.place == "Heaven")
         {
             winImage.sprite = heavenWin;
@@ -65,7 +65,7 @@ public class GameManager : MonoBehaviour
         {
             gameTime += Time.deltaTime;
         }
-        timerText.text = "Timer: " + Mathf.Ceil(gameTime * 100f) / 100f;
+        timerText.text = "Time: " + Mathf.Ceil(gameTime * 100f) / 100f;
         if (playerHealth.Health == 3)
         {
             healthObject.SetActive(true);

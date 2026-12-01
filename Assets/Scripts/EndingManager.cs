@@ -20,12 +20,12 @@ public class EndingManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-		menuButton.onClick.AddListener(Menu);
+		menuButton.onClick.AddListener(Credits);
     }
 
-    void Menu()
+    void Credits()
     {
-        SceneManager.LoadScene("MainMenu");                                                                            
+        SceneManager.LoadScene("Credits");                                                                            
     }
 
     void Update()

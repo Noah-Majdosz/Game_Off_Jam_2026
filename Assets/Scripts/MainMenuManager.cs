@@ -13,12 +13,13 @@ public class MainMenuManager : MonoBehaviour
     public KeyCode shiftKey;
     public Button startButton;
     public Button tutorialButton;
+    public Button creditsButton;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
 		startButton.onClick.AddListener(GameStart);
 		tutorialButton.onClick.AddListener(Tutorial);
-        
+        creditsButton.onClick.AddListener(Credits);
     }
 
     void Update()
@@ -39,10 +40,10 @@ public class MainMenuManager : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            SceneManager.LoadScene("Ending");                                                                            
-        }
+        // if (Input.GetKeyDown(KeyCode.E))
+        // {
+        //     SceneManager.LoadScene("Ending");                                                                            
+        // }
     }
 
     void GameStart()
@@ -53,5 +54,9 @@ public class MainMenuManager : MonoBehaviour
     void Tutorial()
     {
         SceneManager.LoadScene("Tutorial");                                                                            
+    }
+    void Credits()
+    {
+        SceneManager.LoadScene("Credits");                                                                            
     }
 }
